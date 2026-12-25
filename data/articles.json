@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T17:50:47.002Z",
+ "generatedAt": "2026-12-25T23:03:43.686Z",
  "site": {
   "name": "Kertas",
   "tagline": "Malaysia first. The world next.",
@@ -82,31 +82,731 @@
  "counts": {
   "top": 40,
   "malaysia": 120,
-  "world": 114,
-  "business": 52,
-  "investments": 62,
-  "finance": 67,
+  "world": 112,
+  "business": 54,
+  "investments": 60,
+  "finance": 70,
   "tech": 130,
   "sport": 39,
   "opinion": 47
  },
- "failedFeeds": [
-  "globalvoices"
- ],
- "withBody": 328,
+ "failedFeeds": [],
+ "withBody": 330,
  "articles": [
   {
-   "id": "a1d0f3010a7bf7d7",
-   "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-   "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-   "summary": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
-   "published": "2026-12-25T17:30:13.000Z",
+   "id": "1c0db6733d1e816f",
+   "title": "Finland says downed object 'highly likely' a Russian missile",
+   "link": "https://www.nst.com.my/world/world/2026/12/1606220/finland-says-downed-object-highly-likely-russian-missile",
+   "summary": "HELSINKI: An object shot down by Finland’s air force this week was probably a Russian missile carrying explosives, President Alexander Stubb said on Friday, sparking widespread anger at Moscow.",
+   "image": "https://storage.googleapis.com/origin-awsassets.nst.com.my/images/listing-featured/744201622671A70B9E643A91C9D2A0E8_data_0.jpg",
+   "published": "2026-12-25T23:01:32.000Z",
+   "source": "New Straits Times",
+   "feedId": "nst",
+   "topic": "malaysia",
+   "hasBody": true,
+   "top": true
+  },
+  {
+   "id": "1fef7dde07df5d98",
+   "title": "NST CRIME WATCH: RMAF drug hunt, gold scam, robberies and fatal Kulai crash dominate crime week [WATCH]",
+   "link": "https://www.nst.com.my/news/nation/2026/12/1606218/nst-crime-watch-rmaf-drug-hunt-gold-scam-robberies-and-fatal-kulai",
+   "summary": "KUALA LUMPUR: Police are intensifying efforts to track down three key figures believed to be linked to a drug trafficking syndicate suspected of using Royal Malaysian Air Force (RMAF) assets to smuggle narcotics.",
+   "image": "https://storage.googleapis.com/origin-awsassets.nst.com.my/images/listing-featured/447EA25529CAF658D6B1C1B615264C85_data_0.jpg",
+   "published": "2026-12-25T23:00:12.000Z",
+   "source": "New Straits Times",
+   "feedId": "nst",
+   "topic": "malaysia",
+   "hasBody": true,
+   "top": true
+  },
+  {
+   "id": "71039dcb8a9f808a",
+   "title": "Beneath Batang Ai’s waters lie lost villages, above them a new way of life takes shape",
+   "link": "https://www.malaymail.com/news/life/2026/12/26/beneath-batang-ais-waters-lie-lost-villages-above-them-a-new-way-of-life-takes-shape/248452",
+   "summary": "SRI AMAN, Dec 26 — In the early 1980s, more than 10 Iban villages in Batang Ai were submerged to make way for Sarawak’s...",
+   "image": "https://www.malaymail.com/malaymail/uploads/images/2026/12/25/381476.webp",
+   "published": "2026-12-25T23:00:00.000Z",
+   "source": "Malay Mail",
+   "feedId": "malaymail",
+   "topic": "malaysia",
+   "hasBody": true,
+   "top": true
+  },
+  {
+   "id": "665ecfef4bf0a6e4",
+   "title": "Roe, roe, roe your way to Kuala Kedah for a taste of exotic seafood",
+   "link": "https://www.malaymail.com/news/life/2026/12/26/roe-roe-roe-your-way-to-kuala-kedah-for-a-taste-of-exotic-seafood/248445",
+   "summary": "ALOR SETAR, Dec 26 — For exotic seafood lovers, a trip to Kuala Kedah here is well worth the journey for a taste of hors...",
+   "image": "https://www.malaymail.com/malaymail/uploads/images/2026/12/25/381474.webp",
+   "published": "2026-12-25T23:00:00.000Z",
+   "source": "Malay Mail",
+   "feedId": "malaymail",
+   "topic": "malaysia",
+   "hasBody": true,
+   "top": true
+  },
+  {
+   "id": "b1d263caf534765c",
+   "title": "‘He helped make cowboys cool’: Texans remember Clint Eastwood",
+   "link": "https://www.malaymail.com/news/showbiz/2026/12/26/he-helped-make-cowboys-cool-texans-remember-clint-eastwood/248459",
+   "summary": "GLEN ROSE, Dec 26 — Clint Eastwood’s work as an actor and director showed cowboys “in our true form,” said Cort Clanton,...",
+   "image": "https://www.malaymail.com/malaymail/uploads/images/2026/12/25/381494.webp",
+   "published": "2026-12-25T23:00:00.000Z",
+   "source": "Malay Mail",
+   "feedId": "malaymail",
+   "topic": "malaysia",
+   "hasBody": true,
+   "top": true
+  },
+  {
+   "id": "5b4c249d4ac6ce1b",
+   "title": "Year One at six, bullying fears and SPM leaks shape Malaysia’s education story in 2026",
+   "link": "https://www.malaymail.com/news/malaysia/2026/12/26/year-one-at-six-bullying-fears-and-spm-leaks-shape-malaysias-education-story-in-2026/248460",
+   "summary": "KUALA LUMPUR, Dec 26 — It was a year of big ambitions and difficult questions for the country’s education system. While...",
+   "image": "https://www.malaymail.com/malaymail/uploads/images/2026/12/25/381496.webp",
+   "published": "2026-12-25T23:00:00.000Z",
+   "source": "Malay Mail",
+   "feedId": "malaymail",
+   "topic": "malaysia",
+   "hasBody": true,
+   "top": true
+  },
+  {
+   "id": "c1f1ca181b155ba5",
+   "title": "HBO’s Harry Potter series brings Rowling’s magical world to life with lavish sets and promising young cast",
+   "link": "https://www.malaymail.com/news/showbiz/2026/12/26/hbos-harry-potter-series-brings-rowlings-magical-world-to-life-with-lavish-sets-and-promising-young-cast/248379",
+   "summary": "LONDON, Dec 26 — What if the pages of a beloved novel could be brought to life on screen, with room for its characters a...",
+   "image": "https://www.malaymail.com/malaymail/uploads/images/2026/12/25/381362.webp",
+   "published": "2026-12-25T23:00:00.000Z",
+   "source": "Malay Mail",
+   "feedId": "malaymail",
+   "topic": "malaysia",
+   "hasBody": true,
+   "top": true
+  },
+  {
+   "id": "8a61494f223da65a",
+   "title": "LRT Ampang Line at 30: The people and systems keeping it running",
+   "link": "https://www.malaymail.com/news/malaysia/2026/12/26/lrt-ampang-line-at-30-the-people-and-systems-keeping-it-running/247437",
+   "summary": "AMPANG, Dec 26 — Keeping a 30-year-old railway running is no easy task, with worn components and obsolete parts posing o...",
+   "image": "https://www.malaymail.com/malaymail/uploads/images/2026/12/25/380071.webp",
+   "published": "2026-12-25T23:00:00.000Z",
+   "source": "Malay Mail",
+   "feedId": "malaymail",
+   "topic": "malaysia",
+   "hasBody": true,
+   "top": true
+  },
+  {
+   "id": "230f38def094b4d7",
+   "title": "Australia v New Zealand: third men’s cricket Test, day one – live",
+   "link": "https://www.theguardian.com/sport/live/2026/dec/26/australia-v-new-zealand-third-test-boxing-day-one-cricket-mcg-live-updates",
+   "summary": "Updates from the Boxing Day Test at the MCG Play starts at 10.30am local/12.30pm NZDT Get our newsletter The Spin | Get in touch on email It’s very festive out there on the walk in. The stilt performers, the DJ spinning Diana Ross, and huge crowds drifting in…",
+   "image": "https://i.guim.co.uk/img/media/beda84001598ac3523a7aadf6521c0eb7462ede8/390_0_2465_1973/master/2465.jpg?width=700&quality=85&auto=format&fit=max&s=a5de12722e6b33f7ffe0f1cab9bf1aa6",
+   "published": "2026-12-25T22:59:23.000Z",
+   "source": "The Guardian",
+   "feedId": "guardian-sport",
+   "topic": "sport",
+   "hasBody": true,
+   "top": true
+  },
+  {
+   "id": "57222b5a2a08c57f",
+   "title": "South African 200m record holder Munyai dead at 28",
+   "link": "https://www.nst.com.my/sports/others/2026/12/1606214/south-african-200m-record-holder-munyai-dead-28",
+   "summary": "JOHANNESBURG: South African 200m record holder Clarence Munyai, who recently switched to the doping-friendly Enhanced Games, has died at the age of 28, Athletics South Africa said Friday.",
+   "image": "https://storage.googleapis.com/origin-awsassets.nst.com.my/images/listing-featured/1970A8A709F51A0F670339BCE70463F4_data_0.jpg",
+   "published": "2026-12-25T22:32:40.000Z",
+   "source": "New Straits Times",
+   "feedId": "nst",
+   "topic": "malaysia",
+   "hasBody": true,
+   "top": true
+  },
+  {
+   "id": "7160ccc17e45c517",
+   "title": "De Zerbi says Tottenham must spend in January to keep up with competition",
+   "link": "https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
+   "summary": "‘Arsenal, Liverpool won and they spent money’ Backs Dominic Solanke to find goalscoring form Roberto De Zerbi says Tottenham must look to spend in the January transfer market to keep their project on track. The manager oversaw a net outlay of £156m in the…",
+   "image": "https://i.guim.co.uk/img/media/75dbfed541a841a93580e2f466e870ce06b931a9/291_0_2920_2336/master/2920.jpg?width=700&quality=85&auto=format&fit=max&s=d1c3942598167ce986d631fdfff0a9ac",
+   "published": "2026-12-25T22:30:05.000Z",
+   "source": "The Guardian",
+   "feedId": "guardian-sport",
+   "topic": "sport",
+   "hasBody": true,
+   "top": true
+  },
+  {
+   "id": "ec4ec974adb6ce2e",
+   "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
+   "link": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
+   "summary": "Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy There is a song often sung by away supporters at the Stade de la Tuilière, home of Lausanne-Sport: “C’est bleu, c’est blanc, ça…",
+   "image": "https://i.guim.co.uk/img/media/c36d5372c7b827366bf43340cfdf8131805db990/664_0_4618_3695/master/4618.jpg?width=700&quality=85&auto=format&fit=max&s=ba23fcb286d9ca13da7eb9184d4f4821",
+   "published": "2026-12-25T22:30:04.000Z",
+   "source": "The Guardian",
+   "feedId": "guardian-sport",
+   "topic": "sport",
+   "hasBody": true,
+   "top": true
+  },
+  {
+   "id": "a499c293ea449468",
+   "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+   "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "summary": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg",
+   "published": "2026-12-25T22:23:34.000Z",
    "source": "BBC News",
    "feedId": "bbc-world",
    "topic": "world",
    "hasBody": false,
    "top": true
+  },
+  {
+   "id": "12f6bc509270073e",
+   "title": "Kinshasa floods leave at least 115 dead",
+   "link": "https://www.nst.com.my/world/world/2026/12/1606212/kinshasa-floods-leave-least-115-dead",
+   "summary": "KINSHASA: Four days of torrential rain have flooded DR Congo’s capital Kinshasa, sweeping away roads, burying homes in mud and killing at least 115 people, officials said.",
+   "image": "https://storage.googleapis.com/origin-awsassets.nst.com.my/images/listing-featured/CB4F69DC92082D63EAE226860F52AD38_data_0_2.jpg",
+   "published": "2026-12-25T22:23:03.000Z",
+   "source": "New Straits Times",
+   "feedId": "nst",
+   "topic": "malaysia",
+   "hasBody": true,
+   "top": true
+  },
+  {
+   "id": "3b5e3c9dfb6b51ac",
+   "title": "The Star | Malaysia News: National, Regional and World News",
+   "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE41S0MyQngtV0VKd2h5ZVZac3h0ZEFrMVZhVE9STGVqb2U0UHNwamJrOGJ2bFFtQzRNRXBpYzJULXY?oc=5",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-25T22:22:06.000Z",
+   "source": "The Star",
+   "feedId": "gnews-star",
+   "topic": "malaysia",
+   "hasBody": false,
+   "top": true
+  },
+  {
+   "id": "cd49aefd605e9a9a",
+   "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+   "link": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+   "summary": "Iran's spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
+   "image": "",
+   "published": "2026-12-25T22:13:39.000Z",
+   "source": "Al Jazeera",
+   "feedId": "aljazeera",
+   "topic": "world",
+   "hasBody": false,
+   "top": false
+  },
+  {
+   "id": "ec44bd3d6af0f815",
+   "title": "His father built a Singapore home appliance business 50 years ago. Now Stefan Lim is taking it in a new direction",
+   "link": "https://www.channelnewsasia.com/luxury/people/stefan-lim-ceo-casa-holdings-singapore-6731146",
+   "summary": "At the helm of Casa Holdings, the second-generation entrepreneur is bringing together the group’s home appliance and building materials businesses while making a bigger push into online retail.",
+   "image": "https://dam.mediacorp.sg/image/upload/s--8V8mNw7L--/c_crop,h_900,w_1600,x_0,y_83/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/22/stefan-lim-ceo-casa-holdings-singapore.jpg?itok=MEMjfdeJ",
+   "published": "2026-12-25T22:09:08.000Z",
+   "source": "Channel NewsAsia",
+   "feedId": "cna",
+   "topic": "world",
+   "hasBody": false,
+   "top": true
+  },
+  {
+   "id": "b8014a42e6c29406",
+   "title": "'They hang up and cancel the ride': Why getting around is still a struggle for people with disabilities",
+   "link": "https://www.channelnewsasia.com/singapore/disabilities-transport-accessibility-ride-hailing-taxis-private-hire-drivers-fares-6735531",
+   "summary": "A recent government report found that satisfaction with point-to-point transport has declined among people with disabilities, with those who spoke to CNA citing rising fares, inaccessible apps and unhelpful drivers.",
+   "image": "https://dam.mediacorp.sg/image/upload/s--_1niEjVE--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/24/pwd_transport_010.JPG?itok=8tYjCV-n",
+   "published": "2026-12-25T22:00:00.000Z",
+   "source": "Channel NewsAsia",
+   "feedId": "cna",
+   "topic": "world",
+   "hasBody": false,
+   "top": true
+  },
+  {
+   "id": "01fdc72582a6be7a",
+   "title": "Powered by wind, crafted by hand – inside Singapore's jong boat racing scene",
+   "link": "https://www.channelnewsasia.com/cna-insider/in-pixels/jong-boat-racing-singapore-tradition-heritage-6729186",
+   "summary": "",
+   "image": "https://dam.mediacorp.sg/image/upload/s--SGBLxZmL--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/23/ayt_6283.jpg?itok=IVyeqzHP",
+   "published": "2026-12-25T22:00:00.000Z",
+   "source": "Channel NewsAsia",
+   "feedId": "cna",
+   "topic": "world",
+   "hasBody": false,
+   "top": true
+  },
+  {
+   "id": "3856896dd6522137",
+   "title": "Thailand’s dinosaur kingdom: How prehistoric giants could revive the fortunes of the forgotten northeast",
+   "link": "https://www.channelnewsasia.com/asia/dinosaurs-thailand-fossil-tourism-discovery-6717166",
+   "summary": "Fifty years after Thailand’s first dinosaur discovery, a new wave of fossil finds is drawing international scientific attention and raising hopes for economic opportunities in the country’s rural northeast.",
+   "image": "https://dam.mediacorp.sg/image/upload/s--5jngm755--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/15/dinosaurs_thailand-21.jpg?itok=JG1tHVZU",
+   "published": "2026-12-25T22:00:00.000Z",
+   "source": "Channel NewsAsia",
+   "feedId": "cna",
+   "topic": "world",
+   "hasBody": false,
+   "top": true
+  },
+  {
+   "id": "965adeb2b24e7a5b",
+   "title": "Analyst criticises closure of Al Jazeera in Pakistan",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
+   "summary": "Analyst criticises closure of Al Jazeera in Pakistan",
+   "image": "",
+   "published": "2026-12-25T21:58:09.000Z",
+   "source": "Al Jazeera",
+   "feedId": "aljazeera",
+   "topic": "world",
+   "hasBody": false,
+   "top": false
+  },
+  {
+   "id": "c7d151172c2a5de5",
+   "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+   "link": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+   "summary": "First of three truces over holiday period largely holds but Moscow rejects calls for extension A truce between Russia and Ukraine ended on Friday evening without reports of major strikes, although both sides accused each other of violating the ceasefire.…",
+   "image": "https://i.guim.co.uk/img/media/85c261800d41cbc392c2a449ba348b02f0f92672/500_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=0cad9c0eff2bb8db8f765f20d3eebd60",
+   "published": "2026-12-25T21:54:32.000Z",
+   "source": "The Guardian",
+   "feedId": "guardian-world",
+   "topic": "world",
+   "hasBody": true,
+   "top": true
+  },
+  {
+   "id": "38ed9200b7421a6b",
+   "title": "Iraq’s Kataeb Hezbollah claims Thursday attack on Kuwait",
+   "link": "https://www.freemalaysiatoday.com/category/highlight/2026/12/26/iraq-s-kataeb-hezbollah-claims-thursday-attack-on-kuwait",
+   "summary": "The Iraqi armed group said the attack was retaliation for a strike that killed one of its commanders and three Iranians this week.",
+   "image": "https://media.freemalaysiatoday.com/wp-content/uploads/2026/06/cc9aa689-afp-a6ee6t6-kuwait-airport.webp",
+   "published": "2026-12-25T21:49:59.000Z",
+   "source": "Free Malaysia Today",
+   "feedId": "fmt",
+   "topic": "malaysia",
+   "hasBody": true,
+   "top": true
+  },
+  {
+   "id": "7ba8cecb5f8f993b",
+   "title": "Al Jazeera slams Pakistan ban as ‘serious escalation’",
+   "link": "https://www.freemalaysiatoday.com/category/highlight/2026/12/26/al-jazeera-slams-pakistan-ban-as-serious-escalation",
+   "summary": "The Qatari broadcaster said it 'strongly condemns the decision' after Islamabad hit out at its coverage of a militant attack.",
+   "image": "https://media.freemalaysiatoday.com/wp-content/uploads/2024/05/bcceb948-afp__20220511__329v7vn__v3__highres__qatarpalestinianisraelconflictmedia.webp",
+   "published": "2026-12-25T21:40:31.000Z",
+   "source": "Free Malaysia Today",
+   "feedId": "fmt",
+   "topic": "malaysia",
+   "hasBody": true,
+   "top": true
+  },
+  {
+   "id": "a4efe23ef5824919",
+   "title": "Finland says object it shot down was likely to have been a Russian cruise missile",
+   "link": "https://www.channelnewsasia.com/world/finland-shoots-down-likely-russian-cruise-missile-6736951",
+   "summary": "“The risk of unintended escalation is real. Europe must act together to end this war,” President Alexander Stubb says after Finland downs a suspected Russian cruise missile.",
+   "image": "https://dam.mediacorp.sg/image/upload/s--FXyf4rMi--/c_crop,h_449,w_799,x_1,y_4/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-25T113443Z_2_LYNXMPEMBO0AW_RTROPTP_3_FINLAND-SECURITY-DRONE.JPG?itok=h7Kf_DKK",
+   "published": "2026-12-25T21:36:00.000Z",
+   "source": "Channel NewsAsia",
+   "feedId": "cna",
+   "topic": "world",
+   "hasBody": false,
+   "top": true
+  },
+  {
+   "id": "ace0a401be5ff5b0",
+   "title": "Swift’s second-half double lifts Bears past Packers to clinch playoff berth",
+   "link": "https://www.theguardian.com/sport/2026/dec/25/nfl-christmas-day-games-2026-scores-results-roundup",
+   "summary": "Chicago hold off Green Bay 21-19 at Soldier Field Bears reach playoffs for second successive season Packers slip to 8-7 despite two Jordan Love TDs D’Andre Swift rushed for two touchdowns in the second half and Chicago held off Jordan Love and the Green Bay…",
+   "image": "https://i.guim.co.uk/img/media/303456dc536a3ceb5f50a911f2536a6956a069ba/366_0_3876_3103/master/3876.jpg?width=700&quality=85&auto=format&fit=max&s=e3fcfb03f59a0f8e14175dea11555a80",
+   "published": "2026-12-25T21:34:43.000Z",
+   "source": "The Guardian",
+   "feedId": "guardian-sport",
+   "topic": "sport",
+   "hasBody": true,
+   "top": true
+  },
+  {
+   "id": "3479cb61b75f57fd",
+   "title": "Milei predicts ‘inevitable end’ to inflation in Argentina",
+   "link": "https://www.freemalaysiatoday.com/category/highlight/2026/12/26/milei-predicts-inevitable-end-to-inflation-in-argentina",
+   "summary": "The Argentine president made the prediction in a Christmas message 10 months ahead of the October elections in which he will seek a second term.",
+   "image": "https://media.freemalaysiatoday.com/v3/2026/09/54da511f-d8fe-4d3d-97db-df1e8f940d71-EPA-Images---Javier-Milei---Argentina---09092026.webp",
+   "published": "2026-12-25T21:32:00.000Z",
+   "source": "Free Malaysia Today",
+   "feedId": "fmt",
+   "topic": "malaysia",
+   "hasBody": true,
+   "top": true
+  },
+  {
+   "id": "e4402bdbf1749763",
+   "title": "Brazil swelters under intense Christmas Day heat wave",
+   "link": "https://www.freemalaysiatoday.com/category/highlight/2026/12/26/brazil-swelters-under-intense-christmas-day-heat-wave",
+   "summary": "Rio de Janeiro recorded 36.7°C at midday as the city remained under its highest heat alert for a third consecutive day.",
+   "image": "https://media.freemalaysiatoday.com/v3/2026/12/68ecf67f-ca95-4e68-84ed-be1f736e8fbd-EPA-Copacabana-Beach-in-Rio-de-Janeiro-24122026.webp",
+   "published": "2026-12-25T21:24:54.000Z",
+   "source": "Free Malaysia Today",
+   "feedId": "fmt",
+   "topic": "malaysia",
+   "hasBody": true,
+   "top": true
+  },
+  {
+   "id": "7f897f44f54634ea",
+   "title": "US military says no major long-range attacks reported during Ukraine ceasefire",
+   "link": "https://www.freemalaysiatoday.com/category/highlight/2026/12/26/us-military-says-no-major-long-range-attacks-reported-during-ukraine-ceasefire",
+   "summary": "The truces are among the few concrete achievements so far of a US-backed peace effort that has otherwise mostly yielded prisoner swaps.",
+   "image": "https://media.freemalaysiatoday.com/v3/2026/12/435a14b1-4f01-484f-86cb-f18a0e871881-EPA-Kyiv-Christmas-26122026.webp",
+   "published": "2026-12-25T21:17:32.000Z",
+   "source": "Free Malaysia Today",
+   "feedId": "fmt",
+   "topic": "malaysia",
+   "hasBody": true,
+   "top": true
+  },
+  {
+   "id": "a1d0f3010a7bf7d7",
+   "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+   "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+   "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
+   "published": "2026-12-25T21:15:05.000Z",
+   "source": "BBC News",
+   "feedId": "bbc-world",
+   "topic": "world",
+   "hasBody": false,
+   "top": true
+  },
+  {
+   "id": "28a84607e3a9056b",
+   "title": "Xtrackers ETC PLC (XGDE.DE) | Stock Price & Latest News",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pdXJJcWdDNnNCV2lXM1pJRklKU3dhMmh2M01LTXVQYlR3NXByUmhtTnd0TDMtVFlTMGJ4YjFpa3dIU29QUXp5UTJ3aWdZbXRzbnNZdjU4MmY5Zw?oc=5",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-25T21:10:29.000Z",
+   "source": "Reuters",
+   "feedId": "gnews-reuters-markets",
+   "topic": "investments",
+   "hasBody": false,
+   "top": false
+  },
+  {
+   "id": "46b4993e1978aeca",
+   "title": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence",
+   "link": "https://www.channelnewsasia.com/asia/ousted-pm-sheikh-hasina-bangladesh-return-6737071",
+   "summary": "Bangladesh tightens border and airport security as Sheikh Hasina plans a return from India despite a death sentence and fresh unrest fears.",
+   "image": "https://dam.mediacorp.sg/image/upload/s--rDM8e9MR--/c_crop,h_449,w_799,x_1,y_1/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-25T140235Z_1_LYNXMPEMBO0E9_RTROPTP_3_BANGLADESH-POLITICS-HASINA.JPG?itok=avj691qf",
+   "published": "2026-12-25T21:04:00.000Z",
+   "source": "Channel NewsAsia",
+   "feedId": "cna",
+   "topic": "world",
+   "hasBody": false,
+   "top": true
+  },
+  {
+   "id": "12db855c927a4287",
+   "title": "UK homeless remain on streets despite PM’s festive pledge",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
+   "summary": "People sleeping rough remain in the UK despite Andy Burnham’s pledge to offer a route off the streets by Christmas Day.",
+   "image": "",
+   "published": "2026-12-25T20:56:10.000Z",
+   "source": "Al Jazeera",
+   "feedId": "aljazeera",
+   "topic": "world",
+   "hasBody": false,
+   "top": false
+  },
+  {
+   "id": "fdc7a33bcd988c36",
+   "title": "Christmas gifts bring cheer to children with Ebola in DR Congo",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
+   "summary": "Christmas gifts brought joy to children receiving Ebola treatment in eastern DR Congo.",
+   "image": "",
+   "published": "2026-12-25T20:51:52.000Z",
+   "source": "Al Jazeera",
+   "feedId": "aljazeera",
+   "topic": "world",
+   "hasBody": false,
+   "top": false
+  },
+  {
+   "id": "1a71550d65085058",
+   "title": "Alki Consolidated Income ETF (IINC.N) | Stock Price & Latest News",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JQ0IxQUlrRGRKWHFTcW5LTm1pbHllaGtsOHlrNEVaVnNpdUNKaTVfU2NDb1NHcHhNalFIem9rLWhpWm1xTXM5NmZzV3BtWGt5MTVPYWxUclo?oc=5",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-25T20:24:14.000Z",
+   "source": "Reuters",
+   "feedId": "gnews-reuters-markets",
+   "topic": "investments",
+   "hasBody": false,
+   "top": false
+  },
+  {
+   "id": "3636bbd604bff12f",
+   "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+   "summary": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
+   "image": "",
+   "published": "2026-12-25T20:18:38.000Z",
+   "source": "Al Jazeera",
+   "feedId": "aljazeera",
+   "topic": "world",
+   "hasBody": false,
+   "top": false
+  },
+  {
+   "id": "c57a63d2823fa20f",
+   "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+   "link": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+   "summary": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
+   "image": "",
+   "published": "2026-12-25T20:12:52.000Z",
+   "source": "Al Jazeera",
+   "feedId": "aljazeera",
+   "topic": "world",
+   "hasBody": false,
+   "top": false
+  },
+  {
+   "id": "69d433d2a5d00113",
+   "title": "New York governor extends moratorium on datacenters until end of 2027",
+   "link": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
+   "summary": "Kathy Hochul hails ‘nation’s strongest safeguards’ against datacenters but critics say pause does not go far enough New York governor Kathy Hochul has extended the state’s moratorium on the development of new large datacenters to the end of 2027. In July,…",
+   "image": "https://i.guim.co.uk/img/media/d075f6ec4ac32fe63ebd63d523fe26de5dda1b7e/294_0_6307_5045/master/6307.jpg?width=700&quality=85&auto=format&fit=max&s=40958884d7ed3450034f1eccc7571a59",
+   "published": "2026-12-25T20:12:36.000Z",
+   "source": "The Guardian",
+   "feedId": "guardian-world",
+   "topic": "world",
+   "hasBody": true,
+   "top": true
+  },
+  {
+   "id": "b5615a8ee234ffab",
+   "title": "Wembanyama scores 41 as Spurs edge Knicks while Celtics rout Heat on Christmas Day",
+   "link": "https://www.theguardian.com/sport/2026/dec/25/nba-christmas-day-games-2026-scores-results-roundup",
+   "summary": "Spurs win 93-91 in rematch of June’s NBA finals Defending champs below .500 after fourth straight loss Celtics thrash Heat by 46 for 11th straight league win Victor Wembanyama had 41 points and 13 rebounds to lead the San Antonio Spurs to a 93-91 victory over…",
+   "image": "https://i.guim.co.uk/img/media/ed45a6bbefda65b54a39ab7af19e84f71c969039/632_0_4281_3427/master/4281.jpg?width=700&quality=85&auto=format&fit=max&s=e806ff378066f95e2d41a014cfb4a601",
+   "published": "2026-12-25T20:12:19.000Z",
+   "source": "The Guardian",
+   "feedId": "guardian-sport",
+   "topic": "sport",
+   "hasBody": true,
+   "top": true
+  },
+  {
+   "id": "cfdadd1222549971",
+   "title": "Pope prays for Gaza, Sudan, Ukraine in Christmas blessing",
+   "link": "https://www.channelnewsasia.com/world/pope-leo-prayers-gaza-sudan-ukraine-christmas-6737196",
+   "summary": "Civilian suffering in Gaza, Sudan and Ukraine takes centre stage as Pope Leo XIV uses his Christmas blessing to urge an end to global conflict.",
+   "image": "https://dam.mediacorp.sg/image/upload/s--6LeI91Qr--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/26/2026-12-25t113109z_364642811_rc2zepaylczx_rtrmadp_3_christmas-season-pope.JPG?itok=QmbHMSrF",
+   "published": "2026-12-25T20:06:00.000Z",
+   "source": "Channel NewsAsia",
+   "feedId": "cna",
+   "topic": "world",
+   "hasBody": false,
+   "top": true
+  },
+  {
+   "id": "0841cf617a748929",
+   "title": "Sabah's Sovereignty As Part Of Malaysia Non-Negotiable - Mustapha",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80UEIzMS1TMEhyeUdjSWJwY1Y4MzlFQ1ZWUi1IZHI1bHItbVZmdkRsSUNPQzE3ZGJDZU9UNmJVbWJhTDlBa3o5d19BaHpfQVZQUnVTaGk5V01McjgwR045SA?oc=5",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-25T20:00:55.000Z",
+   "source": "Bernama",
+   "feedId": "gnews-bernama",
+   "topic": "malaysia",
+   "hasBody": false,
+   "top": false
+  },
+  {
+   "id": "38d1e4cca33dc4bc",
+   "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+   "summary": "CCTV captures security officials taking part in the closure of Al Jazeera’s Islamabad bureau.",
+   "image": "",
+   "published": "2026-12-25T19:45:43.000Z",
+   "source": "Al Jazeera",
+   "feedId": "aljazeera",
+   "topic": "world",
+   "hasBody": false,
+   "top": false
+  },
+  {
+   "id": "e9d9a62ce0440bf7",
+   "title": "Wisdomtree Commodity Securities Ltd (4RT4.DE) | Stock Price & Latest News",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pWnppVHhfUkxHSjhNT3ItV04xTkhnanl3WWFfWHowTEZ1TWV0VGdtVGJKTS0tQzVibzZjYjZqRGJIOVh1QXhQRHpIYlFwYlZLZzktOHlvbkZVdHZDOGZxaFVONTI?oc=5",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-25T19:44:16.000Z",
+   "source": "Reuters",
+   "feedId": "gnews-reuters-markets",
+   "topic": "investments",
+   "hasBody": false,
+   "top": false
+  },
+  {
+   "id": "9aa7262aadc2f0d9",
+   "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+   "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+   "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca2c/live/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg",
+   "published": "2026-12-25T19:26:38.000Z",
+   "source": "BBC News",
+   "feedId": "bbc-world",
+   "topic": "world",
+   "hasBody": false,
+   "top": false
+  },
+  {
+   "id": "ee7fccd10198a5d1",
+   "title": "King Charles warns AI must not eclipse humanity in Christmas message",
+   "link": "https://www.channelnewsasia.com/world/king-charles-ai-warning-christmas-message-6737186",
+   "summary": "King Charles warns AI can bring “great harm” as well as huge benefits, urging humanity and compassion to outrank technology in his Christmas message.",
+   "image": "https://dam.mediacorp.sg/image/upload/s--PPkV7rjP--/c_crop,h_562,w_1000,x_0,y_43/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/Britain-House-of-Lords_98744.jpg?itok=jB4gutPW",
+   "published": "2026-12-25T19:17:00.000Z",
+   "source": "Channel NewsAsia",
+   "feedId": "cna",
+   "topic": "world",
+   "hasBody": false,
+   "top": false
+  },
+  {
+   "id": "046cd4a9553a2ee7",
+   "title": "‘Kept in the dark’: family of woman shot dead by Oregon police demand answers",
+   "link": "https://www.theguardian.com/us-news/2026/dec/25/oregon-police-shooting",
+   "summary": "Relatives say police have not been forthcoming about why unnamed officer shot and killed Katie Timmerman, 26 The family of a 26-year-old woman who was shot and killed by Oregon police while traveling for Christmas are demanding answers from law enforcement…",
+   "image": "https://i.guim.co.uk/img/media/f4c6abe204a85016df59a803d74bfc353e054666/707_476_3464_2771/master/3464.jpg?width=700&quality=85&auto=format&fit=max&s=7ce614c6fd9ab9a601315f90f366ea30",
+   "published": "2026-12-25T19:15:56.000Z",
+   "source": "The Guardian",
+   "feedId": "guardian-world",
+   "topic": "world",
+   "hasBody": true,
+   "top": false
+  },
+  {
+   "id": "fbe6547891191f36",
+   "title": "Israeli strikes leave widespread destruction across Gaza",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
+   "summary": "Israeli strikes leave widespread destruction across Gaza",
+   "image": "",
+   "published": "2026-12-25T19:15:44.000Z",
+   "source": "Al Jazeera",
+   "feedId": "aljazeera",
+   "topic": "world",
+   "hasBody": false,
+   "top": false
+  },
+  {
+   "id": "c357ebdc3dcaa17a",
+   "title": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
+   "link": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
+   "summary": "US president touted his administration’s record on crime and deportations while downplaying Republicans’ midterm losses.",
+   "image": "",
+   "published": "2026-12-25T19:12:43.000Z",
+   "source": "Al Jazeera",
+   "feedId": "aljazeera",
+   "topic": "world",
+   "hasBody": false,
+   "top": false
+  },
+  {
+   "id": "9ca428f50f07c236",
+   "title": "MACC receives complaint over alleged power abuse in Boustead Plantations acquisition",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rNnJYcUpXTTRQc2o0MkM3NGM0ZHA0LW4yeUpkYS15d015SzNRZ0RLZlE5bEhpVWFYb0ZrV2xycFNkWUxydWxqc1BmeWYwekN5?oc=5",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-25T19:01:58.000Z",
+   "source": "The Edge Malaysia",
+   "feedId": "gnews-edge",
+   "topic": "business",
+   "hasBody": false,
+   "top": false
+  },
+  {
+   "id": "2efebd9f79c724e3",
+   "title": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
+   "summary": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
+   "image": "",
+   "published": "2026-12-25T18:45:31.000Z",
+   "source": "Al Jazeera",
+   "feedId": "aljazeera",
+   "topic": "world",
+   "hasBody": false,
+   "top": false
+  },
+  {
+   "id": "384d0a389fd3f79b",
+   "title": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
+   "link": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
+   "summary": "Authorities had previously tightened controls for international media outlets.",
+   "image": "",
+   "published": "2026-12-25T18:23:08.000Z",
+   "source": "Al Jazeera",
+   "feedId": "aljazeera",
+   "topic": "world",
+   "hasBody": false,
+   "top": false
+  },
+  {
+   "id": "e5d789aaba70d78f",
+   "title": "How is Iran exporting oil despite the US naval blockade?",
+   "link": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
+   "summary": "US asserts naval blockade halts Iran's crude exports, while Tehran explores unofficial routes and diversifies exports.",
+   "image": "",
+   "published": "2026-12-25T18:18:20.000Z",
+   "source": "Al Jazeera",
+   "feedId": "aljazeera",
+   "topic": "world",
+   "hasBody": false,
+   "top": false
+  },
+  {
+   "id": "b7e0aa4c2747e0ef",
+   "title": "100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target",
+   "link": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target",
+   "summary": "Exclusive: Guardian investigation finds 91% of NHS trusts fail to reach benchmark for starting treatment, in results that experts call ‘unacceptable’ Almost every hospital trust in England is failing to meet the key NHS waiting time target for cancer…",
+   "image": "https://i.guim.co.uk/img/media/d014a6918a0dae17085d33af2d5696edf8a7f50e/0_0_3333_2667/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=f0f397da16504069d488af88e4b51051",
+   "published": "2026-12-25T18:06:22.000Z",
+   "source": "The Guardian",
+   "feedId": "guardian-world",
+   "topic": "world",
+   "hasBody": true,
+   "top": false
+  },
+  {
+   "id": "2f7a94f1de4280bc",
+   "title": "Stampede at Nigeria Christmas charity event kills 19",
+   "link": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
+   "summary": "Amnesty Nigeria calls for investigation into deadly charity stampede amid growing poverty and food insecurity.",
+   "image": "",
+   "published": "2026-12-25T17:57:12.000Z",
+   "source": "Al Jazeera",
+   "feedId": "aljazeera",
+   "topic": "world",
+   "hasBody": false,
+   "top": false
+  },
+  {
+   "id": "d19d083328c652dc",
+   "title": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
+   "link": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
+   "summary": "Houthi media report two dead in the Ras Isa attack as thousands of families flee fighting in southwestern Yemen.",
+   "image": "",
+   "published": "2026-12-25T17:51:58.000Z",
+   "source": "Al Jazeera",
+   "feedId": "aljazeera",
+   "topic": "world",
+   "hasBody": false,
+   "top": false
   },
   {
    "id": "898fbaf15f0c2df5",
@@ -119,7 +819,7 @@
    "feedId": "404media",
    "topic": "tech",
    "hasBody": true,
-   "top": true
+   "top": false
   },
   {
    "id": "84b30ead10d9dac0",
@@ -135,15 +835,28 @@
    "top": true
   },
   {
-   "id": "9aa7262aadc2f0d9",
-   "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-   "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-   "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df51/live/64baff90-007f-11f2-9fe4-03042059f9c8.jpg",
-   "published": "2026-12-25T17:00:53.000Z",
-   "source": "BBC News",
-   "feedId": "bbc-world",
-   "topic": "world",
+   "id": "085737b3fcdf9cd9",
+   "title": "The real vs the phoney: in a frightening year, sport mattered more than ever | Barney Ronay",
+   "link": "https://www.theguardian.com/sport/2026/dec/25/frightening-year-sport-mattered-more-than-ever",
+   "summary": "Through transcendence and connection, sport was the light in a dark, worried world – it’s never been more important OK, thanks for that, Christmas. Off you go then. You’re sure you’ll be all right here? If we just leave you on this bench, slumped into your…",
+   "image": "https://i.guim.co.uk/img/media/4f5cbb5ccfdfe0f491d4d4221679e98f5e813e5c/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=4b276498ffa39923167116708e88fa01",
+   "published": "2026-12-25T17:00:01.000Z",
+   "source": "The Guardian",
+   "feedId": "guardian-sport",
+   "topic": "sport",
+   "hasBody": true,
+   "top": false
+  },
+  {
+   "id": "1c7a078f85b18306",
+   "title": "2921.HS%5EB15 - | Stock Price & Latest News",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOFNjZ2ZFYk1XZHZtbzZrZHlMLThQTS1RM21KOTlzS0xWZlFQWDZUazZVQzRaX2xiNmdMQks0b1diRDc0d2JYa2dlNDVCNnVFTnhPbGtoNFVNUTVTd29Ic2UyTHlHV0g2eVAxNGFqcUNuRDZwRjFhNDJfdlMxaFNxN3ZMWDBNSld1VFNBSnRn?oc=5",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-25T16:50:43.000Z",
+   "source": "Reuters",
+   "feedId": "gnews-reuters-markets",
+   "topic": "investments",
    "hasBody": false,
    "top": false
   },
@@ -252,6 +965,19 @@
    "top": false
   },
   {
+   "id": "65dc7f3392c73478",
+   "title": "Vomiting and elation: the dangerous, pulse-racing thrill of Great Lakes sailing",
+   "link": "https://www.theguardian.com/sport/2026/dec/25/dangerous-great-lakes-sailing",
+   "summary": "Fast-moving storms and waves mean ripped sails, bent masts and new adherents seeking a unique challenge Offshore racing on the open ocean is deemed among the biggest challenges in the sailing world. But every year, Lake Huron and Lake Michigan host two of the…",
+   "image": "https://i.guim.co.uk/img/media/967303509458ceeca396d8c546a5b15193334d87/404_0_3226_2581/master/3226.jpg?width=700&quality=85&auto=format&fit=max&s=0ce355e22d442c297d7844ec73560cec",
+   "published": "2026-12-25T16:00:56.000Z",
+   "source": "The Guardian",
+   "feedId": "guardian-sport",
+   "topic": "sport",
+   "hasBody": true,
+   "top": false
+  },
+  {
    "id": "63c3a065e096148b",
    "title": "King Charles warns technology must not eclipse 'light of humanity' in Christmas message",
    "link": "https://www.nst.com.my/world/world/2026/12/1606202/king-charles-warns-technology-must-not-eclipse-light-humanity-christmas",
@@ -321,13 +1047,13 @@
    "title": "Pakistan shuts Al Jazeera office after coverage of militant attack",
    "link": "https://www.nst.com.my/world/world/2026/12/1606198/pakistan-shuts-al-jazeera-office-after-coverage-militant-attack",
    "summary": "ISLAMABAD, Pakistan: Pakistan has invalidated Al Jazeera’s permits for its office, authorities told AFP on Friday, with the move coming after Islamabad had criticised the Qatar-based network’s coverage of a deadly militant attack.",
-   "image": "https://storage.googleapis.com/origin-awsassets.nst.com.my/images/listing-featured/9460F34F96C1142484DE0E72BCE4F1E8_data_0.jpg",
+   "image": "https://storage.googleapis.com/origin-awsassets.nst.com.my/images/listing-featured/9460F34F96C1142484DE0E72BCE4F1E8_data_0_0.jpg",
    "published": "2026-12-25T15:40:30.000Z",
    "source": "New Straits Times",
    "feedId": "nst",
    "topic": "malaysia",
    "hasBody": true,
-   "top": true
+   "top": false
   },
   {
    "id": "bd621c6abeeded34",
@@ -343,19 +1069,6 @@
    "top": false
   },
   {
-   "id": "3b5e3c9dfb6b51ac",
-   "title": "The Star | Malaysia News: National, Regional and World News",
-   "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE41S0MyQngtV0VKd2h5ZVZac3h0ZEFrMVZhVE9STGVqb2U0UHNwamJrOGJ2bFFtQzRNRXBpYzJULXY?oc=5",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-25T15:35:08.000Z",
-   "source": "The Star",
-   "feedId": "gnews-star",
-   "topic": "malaysia",
-   "hasBody": false,
-   "top": false
-  },
-  {
    "id": "c48d451bfd37d1d7",
    "title": "Pope prays for Gaza, Sudan, Ukraine in Christmas blessing",
    "link": "https://www.freemalaysiatoday.com/category/world/2026/12/25/pope-prays-for-gaza-sudan-ukraine-in-christmas-blessing",
@@ -366,7 +1079,7 @@
    "feedId": "fmt",
    "topic": "malaysia",
    "hasBody": true,
-   "top": true
+   "top": false
   },
   {
    "id": "bc089a9353a032df",
@@ -392,7 +1105,7 @@
    "feedId": "fmt",
    "topic": "malaysia",
    "hasBody": true,
-   "top": true
+   "top": false
   },
   {
    "id": "7f864b6a7e8101e3",
@@ -405,20 +1118,20 @@
    "feedId": "nst",
    "topic": "malaysia",
    "hasBody": true,
-   "top": true
+   "top": false
   },
   {
    "id": "259b8675ae0c667c",
    "title": "Asyraf: Don't attack Johari over his decision; Umno must remain united",
    "link": "https://www.nst.com.my/news/nation/2026/12/1606195/asyraf-dont-attack-johari-over-his-decision-umno-must-remain-united",
    "summary": "KUALA LUMPUR: Umno members have been reminded not to attack party vice-president Datuk Seri Johari Abdul Ghani over his decision to remain in the cabinet.",
-   "image": "https://storage.googleapis.com/origin-awsassets.nst.com.my/images/listing-featured/BC5A23EBBB5BD1E15F817A81E3B34B0E_data_1.jpg",
+   "image": "https://storage.googleapis.com/origin-awsassets.nst.com.my/images/listing-featured/BC5A23EBBB5BD1E15F817A81E3B34B0E_data_1_0.jpg",
    "published": "2026-12-25T15:19:43.000Z",
    "source": "New Straits Times",
    "feedId": "nst",
    "topic": "malaysia",
    "hasBody": true,
-   "top": true
+   "top": false
   },
   {
    "id": "e8bf52a1e0f09920",
@@ -444,7 +1157,7 @@
    "feedId": "fmt",
    "topic": "malaysia",
    "hasBody": true,
-   "top": true
+   "top": false
   },
   {
    "id": "3dd1296480110659",
@@ -470,7 +1183,7 @@
    "feedId": "fmt",
    "topic": "malaysia",
    "hasBody": true,
-   "top": true
+   "top": false
   },
   {
    "id": "a04a30530a9d4c57",
@@ -496,7 +1209,7 @@
    "feedId": "nst",
    "topic": "malaysia",
    "hasBody": true,
-   "top": true
+   "top": false
   },
   {
    "id": "650922ab187a6446",
@@ -509,6 +1222,19 @@
    "feedId": "guardian-opinion",
    "topic": "opinion",
    "hasBody": true,
+   "top": false
+  },
+  {
+   "id": "c1aad5c0caca6d5e",
+   "title": "Sabah's sovereignty as part of Malaysia non-negotiable, says Mustapha",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQklMa18xVnBQUlVoUWR0Vk5HY2p3SE1kSkl4Z3FHN0ZGV0ZBUHNTV2ZfSkJnTXpDU0hNUDFHNXVRelVzZElNSGcwMFM0YU91Rmd2NFJBQmpKdFZ6OHhDaHZGczFlaGFNYjN3VzBJSGlTRVhoNUlLLUl3d29OWmtla25BTGNTeVlwTkl0RmhNYVY3UGk1Uzg4YUZzVldObUVseWtZUGZTbF9rdFRuc1hiUEFHUFV4X0l6ZjlMVw?oc=5",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-25T15:03:00.000Z",
+   "source": "The Star",
+   "feedId": "gnews-star",
+   "topic": "malaysia",
+   "hasBody": false,
    "top": false
   },
   {
@@ -548,7 +1274,7 @@
    "feedId": "fmt",
    "topic": "malaysia",
    "hasBody": true,
-   "top": true
+   "top": false
   },
   {
    "id": "2d6f84de6f0505c1",
@@ -561,7 +1287,7 @@
    "feedId": "nst",
    "topic": "malaysia",
    "hasBody": true,
-   "top": true
+   "top": false
   },
   {
    "id": "af37a1008acaf8d1",
@@ -600,7 +1326,7 @@
    "feedId": "fmt",
    "topic": "malaysia",
    "hasBody": true,
-   "top": true
+   "top": false
   },
   {
    "id": "85126fe5516736de",
@@ -613,7 +1339,7 @@
    "feedId": "nst",
    "topic": "malaysia",
    "hasBody": true,
-   "top": true
+   "top": false
   },
   {
    "id": "68e6e92ec8946768",
@@ -626,7 +1352,7 @@
    "feedId": "nst",
    "topic": "malaysia",
    "hasBody": true,
-   "top": true
+   "top": false
   },
   {
    "id": "f98418f3cb099495",
@@ -639,7 +1365,7 @@
    "feedId": "nst",
    "topic": "malaysia",
    "hasBody": true,
-   "top": true
+   "top": false
   },
   {
    "id": "55a3cfb87235b69b",
@@ -652,7 +1378,7 @@
    "feedId": "nst",
    "topic": "malaysia",
    "hasBody": true,
-   "top": true
+   "top": false
   },
   {
    "id": "69196a299742f79d",
@@ -665,7 +1391,20 @@
    "feedId": "fmt",
    "topic": "malaysia",
    "hasBody": true,
-   "top": true
+   "top": false
+  },
+  {
+   "id": "220ec6f37dd4fd44",
+   "title": "Singapore says data of 1.1 million residents may have been breached in a healthcare cyber incident",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNQnlMc2dMeVFmRks4WXkyX0JmQm9tRVVWS3V4UFdJQnZBRXdsTkEwbVREcXMtdlFwTDQtaWFSR1U2VVZxcmRvLTRfVWpveEZSS2JWTzNnNnFVQkthMTRIT19mOEUzVlVFbVI1cWFsZ3ppd3M0U0tXZmU2LUI3S3U2VnM2S1JxblhZWFc3cFdCWXhOWGVpV1Nwazd1YXFZLXVZTnlPaURZeWlocnFsTWZoU1BEVFV1ZTZtaloxb09HZGUwVllWMVB2c0dJeS1xR2ZqMzV4QXBnNS1EazE2RklwbmxxTkhCU0RRWHo2Y01tUS13dw?oc=5",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-25T14:43:00.000Z",
+   "source": "The Star",
+   "feedId": "gnews-star",
+   "topic": "malaysia",
+   "hasBody": false,
+   "top": false
   },
   {
    "id": "f7dd41b9df9e4e65",
@@ -678,7 +1417,7 @@
    "feedId": "fmt",
    "topic": "malaysia",
    "hasBody": true,
-   "top": true
+   "top": false
   },
   {
    "id": "3bbe4d2c37b4641f",
@@ -730,7 +1469,7 @@
    "feedId": "nst",
    "topic": "malaysia",
    "hasBody": true,
-   "top": true
+   "top": false
   },
   {
    "id": "4d44fc8fbb0b4029",
@@ -743,7 +1482,20 @@
    "feedId": "fmt",
    "topic": "malaysia",
    "hasBody": true,
-   "top": true
+   "top": false
+  },
+  {
+   "id": "94194a983bf8ed61",
+   "title": "Indonesia to close its popular Mount Rinjani hiking trails for three months from Jan 1",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPa2NzbnBYeWxlTzYwcXZUTzdjdnFUOXBQdm9wZ2ZKak5BSE9BT0g0X1BRNEp2eFQwZ2hEb3BWaXYwMXZqdGU0eEFxQXhYQU1weWRpYTJWY014MmY0bmlVSVYzWTdhWGJwdXVYT3I3X1JBWWN1dldQX2JoZlk0SzFWdEZwSXdFYTFrNHVaZVl0SC1sSHd6SS1UbEFuQkx0YWZwMG5JMmwzVUhJTy1tU2NtQnlZd1Iyelc3OHV1ZkkxMkJFa3ptMFpINUNITW1RbEtyTmRwakQ4OU1VSjlxZ0ZuZEtTWQ?oc=5",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-25T14:16:00.000Z",
+   "source": "The Star",
+   "feedId": "gnews-star",
+   "topic": "malaysia",
+   "hasBody": false,
+   "top": false
   },
   {
    "id": "9af7a894a68a3152",
@@ -782,7 +1534,7 @@
    "feedId": "nst",
    "topic": "malaysia",
    "hasBody": true,
-   "top": true
+   "top": false
   },
   {
    "id": "816258c9b83cba8b",
@@ -795,7 +1547,33 @@
    "feedId": "nst",
    "topic": "malaysia",
    "hasBody": true,
-   "top": true
+   "top": false
+  },
+  {
+   "id": "27778873a0160a6f",
+   "title": "Borhan, Najwan in running for Selangor MB post, says source",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR2lJNXBwckVDWXJoekhTalVERktwZFZkbmJuNTNaVE9OdVhPYk5qZ1FaY0REa01WWC01M1lWNlJEU3JGSHYxOVQtcXdkNVB0WXdvOEh1ZWpwTXR3V0EwS2RfWkQwSlM1aXNfcEJBMEFuSVpvMS0zY09mNWlQUVkwYWxyTzBlUEVza0lIUE1HXzRKNEw1WWV0YngxNVVPR0Z3a1hOYzR1aS1ZUjg?oc=5",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-25T14:13:00.000Z",
+   "source": "The Star",
+   "feedId": "gnews-star",
+   "topic": "malaysia",
+   "hasBody": false,
+   "top": false
+  },
+  {
+   "id": "d8917cbc595d7cfa",
+   "title": "Thailand's Buddhist Community Embraces Christmas As Major Festive Attraction",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kVC1WZktNcW1BVzNRN0NCYnJSblBuQkRkQjhiZnZRMUR5dnE2U0RVSnAwVFJFQjJsZ012SXhNSkQ0bHJvMDhPa1ZSUExULUZ3MlRMOQ?oc=5",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-25T14:13:00.000Z",
+   "source": "Bernama",
+   "feedId": "gnews-bernama",
+   "topic": "malaysia",
+   "hasBody": false,
+   "top": false
   },
   {
    "id": "5f3b4a80d9f002f7",
@@ -821,7 +1599,7 @@
    "feedId": "fmt",
    "topic": "malaysia",
    "hasBody": true,
-   "top": true
+   "top": false
   },
   {
    "id": "91aa3be7d0b821c5",
@@ -834,7 +1612,7 @@
    "feedId": "nst",
    "topic": "malaysia",
    "hasBody": true,
-   "top": true
+   "top": false
   },
   {
    "id": "02cdcc254033a710",
@@ -902,6 +1680,19 @@
    "top": false
   },
   {
+   "id": "7e37caa619b68173",
+   "title": "Seventeen new airlines expected to begin operations in Malaysia by year-end",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNEh6WVBjbDN1SVhjTm1oMjRIMkdDdlVGQjg0dWxqXzJqNUZzX3pqQms1OU5JVXhEVXRoeXJZSUduQ3JpczJZZGNlbkRxZjJwWUQ0Y3JuNWIwQ0hXLUFCOHgxWEtyd0YtU3VRcEx1SF9LLWk2UXB0aDhjQldXWkRHT2Z0ZGtGdUc3R1V5LThuMUxGLWhyckZDeGtoXzdReVo4RmE4OU9WYTR4LVhsa1lqamRGaUFvdHpTb01GRWhieHhGQjg?oc=5",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-25T13:58:00.000Z",
+   "source": "The Star",
+   "feedId": "gnews-star",
+   "topic": "malaysia",
+   "hasBody": false,
+   "top": false
+  },
+  {
    "id": "3e1ba1fbd31632dc",
    "title": "Kayu Madang landfill fire enters 10th day, 0.85ha still burning",
    "link": "https://www.nst.com.my/news/nation/2026/12/1606172/kayu-madang-landfill-fire-enters-10th-day-085ha-still-burning",
@@ -912,7 +1703,33 @@
    "feedId": "nst",
    "topic": "malaysia",
    "hasBody": true,
-   "top": true
+   "top": false
+  },
+  {
+   "id": "e0594e498483245c",
+   "title": "VietJet-branded Australian airline receives first Boeing jet, targets 2027 launch",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaWJESnNZdFN2VVlGSEVLVF9WeU5rQkVDX0tNOUNURHcxNlE3eEdrVjVJbHhIQmNWYmZYYlVqdHFtRXA4emk3bEdlbmJpTlc1ZXJ2aURXendRRjNxcnJCb2ZMNzEyc0RSQlJWVXZoOWxkaklTMzczV2dlUXQ5Q2l4YXFlWFNUSWVRckZldzZxYlRCWjdyeWEtRDFZTENCNWtzMmpGWElTMnFURGVsYl9iNmZQVXprQ0xycmJHazdLMnItUkJOc21lTWdTOTJWdC1YZ09PQmVpWmFNXzQ?oc=5",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-25T13:48:00.000Z",
+   "source": "The Star",
+   "feedId": "gnews-star",
+   "topic": "malaysia",
+   "hasBody": false,
+   "top": false
+  },
+  {
+   "id": "16327b3c1ec43fa7",
+   "title": "Kayu Madang landfill fire: Operation enters 10th day, 2.1 acres still burning",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ25XN0tGYVl6ZDdxRGs5bExYQm05SXo4dk5hRm1KY3pXY09uTFNZcVdKMU1YSjJUZ05SS0pUaW11WWNzQVpTM2JfcXdmT3o3Q3dhX1BSUklnSFh4LWY3eDE1MTlIYmR4STVCa3laUWR1QjVENU5vejlMa0dFSVF6WllkTGtOOVA3d2pQNlBoZnhsV29JcVpsOEFTbi1tTHliZTVfaTFSZHUwZ1drYVo0OTN4VWlJM2ZOQ1N0TFU1WlI0QQ?oc=5",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-25T13:47:00.000Z",
+   "source": "The Star",
+   "feedId": "gnews-star",
+   "topic": "malaysia",
+   "hasBody": false,
+   "top": false
   },
   {
    "id": "c5d8ed03142d768f",
@@ -938,7 +1755,7 @@
    "feedId": "fmt",
    "topic": "malaysia",
    "hasBody": true,
-   "top": true
+   "top": false
   },
   {
    "id": "b89a74148d3c7a31",
@@ -951,7 +1768,7 @@
    "feedId": "nst",
    "topic": "malaysia",
    "hasBody": true,
-   "top": true
+   "top": false
   },
   {
    "id": "7bdf00821e3e9ca6",
@@ -967,6 +1784,19 @@
    "top": false
   },
   {
+   "id": "a4a6b2848c69f669",
+   "title": "‘Rest in peace, Manong’: Filipino driver, 62, mourned after tragic car park plunge in HK",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWGlSa2hza1o0ZWhXcGtUYVE5M1dSQnhNQk52eC1jZDYwUXAyM0ZKc2pfemxhSmxxek9wTFdicF93MHZLZklsMWQxcDgyTVh1SWxZazlvNEQ1S013Vm9ITGFnQWhXblh4WVJlRXZFcjRFRC1HeUUxMjlhd1hkQnJINnpPMHhTMlExd2lQblFxbU9LV25mZktRaWV1SDNlRVlxOTVYclBvbTFZUzByZHNpOHRTNE5HRXpDRlZobFF3NXl1Umt6VkdZUTNwUmZzNjQtSWdRR1VrTjNyLVpXamc?oc=5",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-25T13:37:00.000Z",
+   "source": "The Star",
+   "feedId": "gnews-star",
+   "topic": "malaysia",
+   "hasBody": false,
+   "top": false
+  },
+  {
    "id": "127eee2ed47546f1",
    "title": "Woman falls, injures thigh while hiking Gunung Baling without guide",
    "link": "https://www.nst.com.my/news/regional/2026/12/1606166/woman-falls-injures-thigh-while-hiking-gunung-baling-without-guide",
@@ -977,7 +1807,7 @@
    "feedId": "nst",
    "topic": "malaysia",
    "hasBody": true,
-   "top": true
+   "top": false
   },
   {
    "id": "d7735164124daeab",
@@ -1006,6 +1836,19 @@
    "top": false
   },
   {
+   "id": "7b6a744e97fabcbd",
+   "title": "US Senate fails to pass defence policy budget, set to break 65-year streak",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVGJYQmcwcU80ZlBTQ0hya0RwTkJHSFBBM3FKTnlFTTl4Q0JFWDFPMXdHQS1zTFIwOV9Id1Y0UDB4c1d0NnAyM2FrTTFzOGdrTUc1YnM0MDMxUHhqUjN0MWlORWpkSEk0RW9iem53dmlLQVlzemZ1b18wUF9ta2d3UDdxYmhyZEpHNnhyVmhlQU9GZW4xeUhaWmdJZVNuUUhlRVBsT1BlNFNmdUMwYTJGMjBRem1hOUVjTzl0Z09aRG5QVjI3VVVzbDYxa1FuYzB6Y0E?oc=5",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-25T13:30:00.000Z",
+   "source": "The Star",
+   "feedId": "gnews-star",
+   "topic": "malaysia",
+   "hasBody": false,
+   "top": false
+  },
+  {
    "id": "7712217e3bcc6f4c",
    "title": "Ukraine, Russia report violations as Christmas truce nears end",
    "link": "https://www.freemalaysiatoday.com/category/world/2026/12/25/ukraine-russia-report-violations-as-christmas-truce-nears-end",
@@ -1016,7 +1859,7 @@
    "feedId": "fmt",
    "topic": "malaysia",
    "hasBody": true,
-   "top": true
+   "top": false
   },
   {
    "id": "4412036ae4dac438",
@@ -1042,7 +1885,7 @@
    "feedId": "fmt",
    "topic": "malaysia",
    "hasBody": true,
-   "top": true
+   "top": false
   },
   {
    "id": "b1d323d0dd3ecf11",
@@ -1055,7 +1898,7 @@
    "feedId": "nst",
    "topic": "malaysia",
    "hasBody": false,
-   "top": true
+   "top": false
   },
   {
    "id": "866bf84eb4fe31e0",
@@ -1071,42 +1914,16 @@
    "top": false
   },
   {
-   "id": "56a31dcccce6c303",
-   "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-   "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-   "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/972d/live/811d0a00-0059-11f2-a018-bd4753dcd909.png",
-   "published": "2026-12-25T13:03:48.000Z",
-   "source": "BBC News",
-   "feedId": "bbc-world",
-   "topic": "world",
+   "id": "c6bcb394cbfaad51",
+   "title": "48-hour data breach reporting rule needed to counter AI attacks, official says",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaTJXSTZJUklUQ1lRNHBDRTlzcVc0V0FCallQdEZPLXRsSVZZR2MzYjRVamN1SWx3QXBIeWE1N2pUMTFhQldDaTgtX3dPeUJCaTRCbllWVXhuM01HRnRqSFN1aWVlMk8wV0pEdnlnX0JBMk5Tb2JmbXRtb0tmZlYxa2R2MTB0eDBhMHZTYTJfRUpBWkl6QzRTSVNueHVIS04temhQZG04VjNzWGhsWldyQ2NUNXNaSXg1aTdNenI2RHJrQnB3bHV3OW81UUxxYXFPODBCSVJHWQ?oc=5",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-25T13:11:00.000Z",
+   "source": "The Star",
+   "feedId": "gnews-star",
+   "topic": "malaysia",
    "hasBody": false,
-   "top": false
-  },
-  {
-   "id": "7e9d1947feac6001",
-   "title": "Woman, 54, rescued after being injured while hiking at Cherok Tokun",
-   "link": "https://www.nst.com.my/news/regional/2026/12/1606151/woman-54-rescued-after-being-injured-while-hiking-cherok-tokun",
-   "summary": "BUKIT MERTAJAM: A 54-year-old woman was rescued after being injured while hiking at Cherok Tokun Nature Park in Jalan Kolam here this morning.",
-   "image": "https://storage.googleapis.com/origin-awsassets.nst.com.my/images/listing-featured/8917E73368A9106B390C8C326D54F167_data_0.jpg",
-   "published": "2026-12-25T13:03:39.000Z",
-   "source": "New Straits Times",
-   "feedId": "nst",
-   "topic": "malaysia",
-   "hasBody": true,
-   "top": false
-  },
-  {
-   "id": "731e651ac4489417",
-   "title": "News@9: Today's top headlines - December 25, 2026 [WATCH]",
-   "link": "https://www.nst.com.my/news/regional/2026/12/1606149/news9-todays-top-headlines-december-25-2026-watch",
-   "summary": "Here are today's biggest stories:",
-   "image": "https://storage.googleapis.com/origin-awsassets.nst.com.my/images/listing-featured/A163626344ABB21DF94AF256E956F853_data_0.jpg",
-   "published": "2026-12-25T13:03:13.000Z",
-   "source": "New Straits Times",
-   "feedId": "nst",
-   "topic": "malaysia",
-   "hasBody": true,
    "top": false
   },
   {
@@ -1175,11 +1992,11 @@
    "top": false
   },
   {
-   "id": "df04f31551399fa7",
-   "title": "Turkey’s homegrown Kaan stealth fighter takes to skies in latest milestone for defence industry",
-   "link": "https://www.malaymail.com/news/world/2026/12/25/turkeys-homegrown-kaan-stealth-fighter-takes-to-skies-in-latest-milestone-for-defence-industry/248467",
-   "summary": "ANKARA, Dec 25 — The second prototype version of Turkey’s Kaan stealth fighter carried out its first 15-minute flight Th...",
-   "image": "https://www.malaymail.com/malaymail/uploads/images/2026/12/25/381501.webp",
+   "id": "3bd2b1df70435107",
+   "title": "She never mastered the chisel, but she’s keeping her husband’s woodcarving legacy alive in Terengganu",
+   "link": "https://www.malaymail.com/news/life/2026/12/25/she-never-mastered-the-chisel-but-shes-keeping-her-husbands-woodcarving-legacy-alive-in-terengganu/248457",
+   "summary": "JERTIH, Dec 25 — Unwilling to let the woodcarving heritage painstakingly nurtured by her husband over four decades fade...",
+   "image": "https://www.malaymail.com/malaymail/uploads/images/2026/12/25/381491.webp",
    "published": "2026-12-25T13:00:00.000Z",
    "source": "Malay Mail",
    "feedId": "malaymail",
@@ -1188,11 +2005,11 @@
    "top": false
   },
   {
-   "id": "3bd2b1df70435107",
-   "title": "She never mastered the chisel, but she’s keeping her husband’s woodcarving legacy alive in Terengganu",
-   "link": "https://www.malaymail.com/news/life/2026/12/25/she-never-mastered-the-chisel-but-shes-keeping-her-husbands-woodcarving-legacy-alive-in-terengganu/248457",
-   "summary": "JERTIH, Dec 25 — Unwilling to let the woodcarving heritage painstakingly nurtured by her husband over four decades fade...",
-   "image": "https://www.malaymail.com/malaymail/uploads/images/2026/12/25/381491.webp",
+   "id": "df04f31551399fa7",
+   "title": "Turkey’s homegrown Kaan stealth fighter takes to skies in latest milestone for defence industry",
+   "link": "https://www.malaymail.com/news/world/2026/12/25/turkeys-homegrown-kaan-stealth-fighter-takes-to-skies-in-latest-milestone-for-defence-industry/248467",
+   "summary": "ANKARA, Dec 25 — The second prototype version of Turkey’s Kaan stealth fighter carried out its first 15-minute flight Th...",
+   "image": "https://www.malaymail.com/malaymail/uploads/images/2026/12/25/381501.webp",
    "published": "2026-12-25T13:00:00.000Z",
    "source": "Malay Mail",
    "feedId": "malaymail",
@@ -1227,29 +2044,16 @@
    "top": false
   },
   {
-   "id": "3f00e0986ee57272",
-   "title": "Bangladesh residents fear new violence as Hasina plans return",
-   "link": "https://www.nst.com.my/world/world/2026/12/1606146/bangladesh-residents-fear-new-violence-hasina-plans-return",
-   "summary": "BENAPOLE: Residents in a Bangladesh border district on Friday feared fresh anarchy and violence as ousted premier Sheikh Hasina plans to return home after living in exile in India for two years.",
-   "image": "https://storage.googleapis.com/origin-awsassets.nst.com.my/images/listing-featured/272D25A7B42C314F06C01F437E79ADDC_data_0.jpg",
-   "published": "2026-12-25T12:58:45.000Z",
-   "source": "New Straits Times",
-   "feedId": "nst",
+   "id": "d74911a8a04066e5",
+   "title": "Fourth catapult on China’s Type 004 signals bid to match US supercarriers",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOd3I3dHlWT2VXWGlrZE01cE14YWVrbnpGdENvWkZBQ21CSUgxUDNXN2tES3d4SHdKS1hhZWxyTFM5UXFlLWlFWGF6OVhPZU0wTEpZM2Y5UkdsR3BqM3dTWm5LbThWUlZwZXpPRTVDWElKR3oyY3hBenJvOHFFOHpkZWEyU0V6S0xoYS1MWHdUWXpWdXZPZnhkeVBfZ2d2UGJiMHE4Z194SFhDRlJWR1czY09iazRzemhMMnV5SUZSNVFPR0dNMVdLNTlrdUJacWRS?oc=5",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-25T13:00:00.000Z",
+   "source": "The Star",
+   "feedId": "gnews-star",
    "topic": "malaysia",
-   "hasBody": true,
-   "top": false
-  },
-  {
-   "id": "c193fc5d86aa6835",
-   "title": "Tanker chief engineer suffering breathing difficulties rescued in medevac",
-   "link": "https://www.nst.com.my/news/regional/2026/12/1606144/tanker-chief-engineer-suffering-breathing-difficulties-rescued",
-   "summary": "KUALA LANGAT: A 59-year-oldchief engineer was rescued after experiencing breathing difficulties while on duty aboard a tanker off the coast here last night.",
-   "image": "https://storage.googleapis.com/origin-awsassets.nst.com.my/images/listing-featured/FA57C91C297C320FE374F7C08B41112E_data_0.jpg",
-   "published": "2026-12-25T12:53:19.000Z",
-   "source": "New Straits Times",
-   "feedId": "nst",
-   "topic": "malaysia",
-   "hasBody": true,
+   "hasBody": false,
    "top": false
   },
   {
@@ -1266,6 +2070,19 @@
    "top": false
   },
   {
+   "id": "0d0d40f4b23f09fe",
+   "title": "School VPNs? Why some Chinese universities are helping students bypass ‘Great Firewall’",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWTQ2OTFqSGdxX0tRd2RIOWNPZXo4dlp0UlYzZG92Nkk2WHkyYWg4YURJU3BTLU8xSHh2TW43Y2JxSi1BVkE4eGpVUk9TT2JBM2FyOGN1WjJMSG9tZzlzeUZma2dUT2NUMWdqSnp0SGc2bGpqWTZOSkNKSXU3RDRVTjRzbzIzZ0c2anByaTRTVEpHN2JobUVoZ1NRMk8tNXNCSm93dTJ0R1Jia1hXY0tzT0NqdDBjSldpRmFxZHhyQ083ZDZBUkpPdXN0SVlINzQ2SDlPNEJsYUVuUHFqSjctZExR?oc=5",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-25T12:41:00.000Z",
+   "source": "The Star",
+   "feedId": "gnews-star",
+   "topic": "malaysia",
+   "hasBody": false,
+   "top": false
+  },
+  {
    "id": "45e3a6d248d51282",
    "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
    "link": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
@@ -1276,19 +2093,6 @@
    "feedId": "aljazeera",
    "topic": "world",
    "hasBody": false,
-   "top": false
-  },
-  {
-   "id": "7a1d409b114d31bc",
-   "title": "Johari has chosen to put national interests above party politics, says Salleh",
-   "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/25/johari-has-chosen-to-put-national-interests-above-party-politics-says-salleh",
-   "summary": "The former Sabah chief minister says loyalty to one’s party does not diminish one’s responsibility to the nation.",
-   "image": "https://media.freemalaysiatoday.com/wp-content/uploads/2024/09/af98623a-salleh-said-keruak-umno-shirt-bernama-270924.webp",
-   "published": "2026-12-25T12:29:00.000Z",
-   "source": "Free Malaysia Today",
-   "feedId": "fmt",
-   "topic": "malaysia",
-   "hasBody": true,
    "top": false
   },
   {
@@ -1305,15 +2109,28 @@
    "top": false
   },
   {
-   "id": "7208ca3c765d4dbf",
-   "title": "Swiss Railway Subsidiary Hit By Data Breach Affecting 31,000 Customers",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ieHQtWlJoaGp6bE5TTEVnS1ZiUzhqX3QzZHc3TUp6Q1QtZFZma25UakNNZmdSMW16LUoyZWFkVU10aWtRdnQyZllSS1F2UjlSa01sTg?oc=5",
+   "id": "e27643e7730def18",
+   "title": "MVTG.F%5EE11 - | Stock Price & Latest News",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZVM3WW01eTJWYWJIRTJGQ0R1ZUtSVkh6ODBwT1loR2c3dFVnMUQ4UmhoNzVGLWhYLU5LSjByOFJVeUFSUl9oNUhhNUl3Vm1MMjlrRHRkdWRhUFo2X2p1bU02MWw3Qkp4V01wa2RzaTgwSkVzV3NWV0VIeGIxRV9JdmhZd2FCdlpmblJJLTBpZw?oc=5",
    "summary": "",
    "image": "",
-   "published": "2026-12-25T12:27:00.000Z",
-   "source": "Bernama",
-   "feedId": "gnews-bernama",
-   "topic": "malaysia",
+   "published": "2026-12-25T12:21:47.000Z",
+   "source": "Reuters",
+   "feedId": "gnews-reuters-markets",
+   "topic": "investments",
+   "hasBody": false,
+   "top": false
+  },
+  {
+   "id": "56a9038735842cce",
+   "title": "ECRL on track to start commercial operations by Jan 2027 [WATCH] - NST Online",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTGlmQjM1VVloT1VLX2tNVGhOckZlZ09Pejl3aWtlaDBKTEM0bUY1emZiZGdzQUNZc0tHMjF4VzJ1VmQyWGF6RkxyblFOaUhyOGJIVFRPMEtFOG1oM1F0X0xRVEJJRU9oRVo5TklRQTA3YnZEa1UxaUozd2Fib05PZm44OVJrOU10XzhMSmZWQUQ1OEVoazFNMDBqaWZDbmtPX1hVX0F2cDR1ZkhfM3RJeNIBtgFBVV95cUxQVlB6S3hCM0EyWGpUejhxQ0dnUndqVldsNGNub1ZPOGZfdnZNZFRudXBGNWh4Q2VUT1RzOWptMF9WRE0yU29RLXAtWTZqcWRXNklvTXI3ek45eHYtM0hhOTd4MFQ0aElPdWtuZ2VTaVRWT0htRUp0S2ZidldRSnlFak5PUm5VZ2NVMHFCd3RYNnZINkhUeVlhYjBhY085NVNra214QURDSzkzdGpUelI1WklLbGMtQQ?oc=5",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-25T12:21:40.000Z",
+   "source": "New Straits Times",
+   "feedId": "gnews-nst-business",
+   "topic": "finance",
    "hasBody": false,
    "top": false
   },
@@ -1331,19 +2148,6 @@
    "top": false
   },
   {
-   "id": "dd10577b85fa0cf9",
-   "title": "Ketua hakim syarie pertama meninggal dunia pada usia 87",
-   "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/25/ketua-hakim-syarie-pertama-meninggal-dunia-pada-usia-87",
-   "summary": "Sheikh Ghazali Abdul Rahman mendedikasikan lima dekad usianya dalam membangunkan sistem perundangan dan hukum syariah.",
-   "image": "https://media.freemalaysiatoday.com/v3/2026/12/51886655-d993-4303-ae31-673c55726cc2-Sheikh-Ghazali-Abdul-Rahman-fb-251226-1.jpg",
-   "published": "2026-12-25T12:19:00.000Z",
-   "source": "Free Malaysia Today",
-   "feedId": "fmt",
-   "topic": "malaysia",
-   "hasBody": true,
-   "top": false
-  },
-  {
    "id": "6311afe8546c077d",
    "title": "Johor police classify soldier’s fall into Sungai Sedili as missing person case",
    "link": "https://www.malaymail.com/news/malaysia/2026/12/25/johor-police-classify-soldiers-fall-into-sungai-sedili-as-missing-person-case/248489",
@@ -1357,16 +2161,29 @@
    "top": false
   },
   {
-   "id": "66dd990c59c7c7e6",
-   "title": "Sudan’s army says RSF attacked from Ethiopia as drones strike eastern city",
-   "link": "https://www.freemalaysiatoday.com/category/world/2026/12/25/sudan-s-army-says-rsf-attacked-from-ethiopia-as-drones-strike-eastern-city",
-   "summary": "Drone strikes by the Rapid Support Forces hit the eastern city of Gedaref, killing three people in one attack.",
-   "image": "https://media.freemalaysiatoday.com/v3/2026/12/56ff253b-ef9e-4258-a7a3-a0e3a6c8fe1c-AFP__20240110__34CM4CN__v2__MidRes__SudanConflict_cropped_1-1-.webp",
-   "published": "2026-12-25T12:10:00.000Z",
-   "source": "Free Malaysia Today",
-   "feedId": "fmt",
+   "id": "973517d4e5837d90",
+   "title": "Two tankers catch fire in Strait of Hormuz, north of Ghanam Island, confirms IRGC",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQzkzUnJ1WVRuZ2FUQTNOcEUyQ0lUczN0VDMza2ZZUHhiZ0hKVmszV254RlRyZHliREF6TTdIOHhuUG1fSjlrRjBBVG9rb3VMdm5WNmplVXZTYzBaNzVHV2VsbTl6NlpKaDlJVk9oZC13amVobktJSC1zTW1EbHRqR0lMa2NnUUNzaU1DeDVFd2RaREN6YWs5VDN5UUxPU1ZjOHRzUWo5ZklQNVNsaDIzcHdCQ2dDUFBzeTQ3M0dnQ2o0Z0JmYVFMbm1xQ2V6enRQTDBsbzZsbzhUZw?oc=5",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-25T12:09:00.000Z",
+   "source": "The Star",
+   "feedId": "gnews-star",
    "topic": "malaysia",
-   "hasBody": true,
+   "hasBody": false,
+   "top": false
+  },
+  {
+   "id": "fe14003ee4753de9",
+   "title": "China’s central bank flags bond-market risks after yields slide",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5sX3A3U1luTTVKM25TMkFSblpRcDA3TlA1RjFvUHVMLW1keTg2OWItcXVoNlJ2RzRFUVhDQml1VjM3ZjRZRzVUYTlVblBkenlZ?oc=5",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-25T12:07:30.000Z",
+   "source": "The Edge Malaysia",
+   "feedId": "gnews-edge",
+   "topic": "business",
+   "hasBody": false,
    "top": false
   },
   {
@@ -1376,19 +2193,6 @@
    "summary": "Palestinian women who survived deadly Israeli attacks struggle to provide for children while also coping with trauma.",
    "image": "",
    "published": "2026-12-25T12:05:58.000Z",
-   "source": "Al Jazeera",
-   "feedId": "aljazeera",
-   "topic": "world",
-   "hasBody": false,
-   "top": false
-  },
-  {
-   "id": "b7f5ee224cbabab4",
-   "title": "Sudan accuses RSF of launching attacks from Ethiopia",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss",
-   "summary": "Sudan’s army says RSF fighters crossed from Ethiopian territory to launch attacks in Gadarif",
-   "image": "",
-   "published": "2026-12-25T12:05:27.000Z",
    "source": "Al Jazeera",
    "feedId": "aljazeera",
    "topic": "world",
@@ -1500,32 +2304,6 @@
    "top": false
   },
   {
-   "id": "f9c114c7591f085e",
-   "title": "Umno division leader hits back at Puad for mocking Umno-PAS unity efforts",
-   "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/25/umno-division-leader-hits-back-at-puad-for-mocking-umno-pas-unity-efforts",
-   "summary": "Segamat Umno deputy chief Bastien Onn says Puad Zarkashi should not question the party's unity efforts when he himself had failed to remain in Umno.",
-   "image": "https://media.freemalaysiatoday.com/v3/2026/12/aca7c6af-e348-47bb-9ff6-5032ca0f5c7b-Bastien-Onn-and-Puad-Zarkashi-251226.jpg",
-   "published": "2026-12-25T12:00:00.000Z",
-   "source": "Free Malaysia Today",
-   "feedId": "fmt",
-   "topic": "malaysia",
-   "hasBody": true,
-   "top": false
-  },
-  {
-   "id": "d325c4fcd1b87b69",
-   "title": "Pemimpin bahagian bidas Puad sindir usaha penyatuan ummah Umno-PAS",
-   "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/25/pemimpin-bahagian-bidas-puad-sindir-usaha-penyatuan-ummah-umno-pas",
-   "summary": "Timbalan Ketua Umno Segamat, Bastien Onn, membidas Puad Zarkashi atas cadangan tubuh parti baharu 'UmPAS'.",
-   "image": "https://media.freemalaysiatoday.com/v3/2026/12/aca7c6af-e348-47bb-9ff6-5032ca0f5c7b-Bastien-Onn-and-Puad-Zarkashi-251226.jpg",
-   "published": "2026-12-25T12:00:00.000Z",
-   "source": "Free Malaysia Today",
-   "feedId": "fmt",
-   "topic": "malaysia",
-   "hasBody": true,
-   "top": false
-  },
-  {
    "id": "fd873e3d5f98b485",
    "title": "Labis-Bekok REE: DOE urged to hold public dialogue, justify deadline decision",
    "link": "https://www.malaysiakini.com/news/917200-labis-bekok-ree-doe-urged-to-hold-public-dialogue-justify-deadline-decision",
@@ -1578,6 +2356,19 @@
    "top": false
   },
   {
+   "id": "f6d0190e78568c20",
+   "title": "Is giving your kid a sip of alcohol really harmless?",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQnhtTzlwTXUyam9sU3ZkQXY2XzMzanloTUR0bnc3OWxOWEFMS0RHTUsybkQ5OW1LcEVzT0E1cVFlM2ZPQ25sRzNWcHlJandpYkhjQ2xoVjhVdEVhSXpzeXE1RWItWFhJWDlNcENDQlNOR3NyWlJ6NlVrRlkwdzZBd1FUU2Y2akhwWmwxVXM3dkVxekwwWEJSQ1p0bUJMV01SeXJmZnB5SXc?oc=5",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-25T12:00:00.000Z",
+   "source": "The Star",
+   "feedId": "gnews-star",
+   "topic": "malaysia",
+   "hasBody": false,
+   "top": false
+  },
+  {
    "id": "c6868525dbb1b6fe",
    "title": "South African sprinter Munyai dies aged 28",
    "link": "https://www.channelnewsasia.com/sport/south-african-sprinter-munyai-dies-aged-28-6737006",
@@ -1588,19 +2379,6 @@
    "feedId": "cna",
    "topic": "world",
    "hasBody": false,
-   "top": false
-  },
-  {
-   "id": "c7d151172c2a5de5",
-   "title": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
-   "link": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
-   "summary": "Moscow and Kyiv accuse each other of breaches but first of three ceasefires over holiday period largely holding Russian attacks on Ukraine have killed two people and wounded eight more as Moscow and Kyiv continue to accuse each other of violating the first in…",
-   "image": "https://i.guim.co.uk/img/media/85c261800d41cbc392c2a449ba348b02f0f92672/500_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=0cad9c0eff2bb8db8f765f20d3eebd60",
-   "published": "2026-12-25T11:58:39.000Z",
-   "source": "The Guardian",
-   "feedId": "guardian-world",
-   "topic": "world",
-   "hasBody": true,
    "top": false
   },
   {
@@ -1630,25 +2408,25 @@
    "top": false
   },
   {
+   "id": "8342c67569bd67d8",
+   "title": "Why no US readout of the Trump-Xi Miami meeting even after 6 days?",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNU3F0MXNJcE84SFpjajI5WnVTQnR6LU4zMTJQVjNFQVVmMGEtcWU0bWtiQjE5WmhlU0VXWG10THpEN1Q5Vm54dmIwYU9wYkdMMDBENWtGaldHeFVvY3VCM2tDR1pWMDI4SkktRVFtNlJPZkNzSGhIbm5leUpoQjdCQ2NYY1V6S1dyVkxGck9YYzlrc2U2bzhYRElhMy1SVzBoVjF4ci1QM2tVWmNNYlV4V0FxS3hPX0F0blg2WHI1RmRBOGp6alY0?oc=5",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-25T11:37:00.000Z",
+   "source": "The Star",
+   "feedId": "gnews-star",
+   "topic": "malaysia",
+   "hasBody": false,
+   "top": false
+  },
+  {
    "id": "5049fc7e38294c18",
    "title": "Anwar Urges Parents To Use School Holidays To Guide Children",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jWFZYUk95MXRiMENpRGVNd2Nxc2ZsbXFMNUFmWTV2NlNlaVdQUFJBOTZWaWRKSzZkQ0dMVFpja1EtaEVsY2o0TnJ3TDNWNTFKVDhlN3VIdG1jZjc2ZjNvWDVBQ0g?oc=5",
    "summary": "",
    "image": "",
    "published": "2026-12-25T11:35:57.000Z",
-   "source": "Bernama",
-   "feedId": "gnews-bernama",
-   "topic": "malaysia",
-   "hasBody": false,
-   "top": false
-  },
-  {
-   "id": "9f506d266854816d",
-   "title": "No Reason To Dissolve Parliament, Honour Five-year Support Agreement - Anwar",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CMV9JWmVSNXpaRnlTeXBfSTFvT3VGNWxkd0J3YWtWME05TDU4bmlCV3JwSE8zYmJXR21xTU1wOGtlQ0ZrWWlnbGtlUnFUYkpoU3ZWUkZKU3dlSzA2UUpOdXBIaHI?oc=5",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-25T11:35:42.000Z",
    "source": "Bernama",
    "feedId": "gnews-bernama",
    "topic": "malaysia",
@@ -1691,19 +2469,6 @@
    "source": "Bernama",
    "feedId": "gnews-bernama",
    "topic": "malaysia",
-   "hasBody": false,
-   "top": false
-  },
-  {
-   "id": "4d68845680bcfb60",
-   "title": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
-   "link": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
-   "summary": "Gaza's small Christian community prays for normal life as dozens gather at Holy Family Church amid Israeli attacks.",
-   "image": "",
-   "published": "2026-12-25T11:32:57.000Z",
-   "source": "Al Jazeera",
-   "feedId": "aljazeera",
-   "topic": "world",
    "hasBody": false,
    "top": false
   },
@@ -1773,6 +2538,19 @@
    "top": false
   },
   {
+   "id": "18ea6585ac24b460",
+   "title": "Japan approves a record US$82.8bil defense budget, ramping up drones and stealth strike",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZmlPRG90QUo1dGx2a2todlAyZ1RTdHo3YVNmRGFFRzJ5WUZLeTdOU1BqSGFlUlM2QnN4WTIyTWo5amJKN0FXWkQ3MXFDTUF5MzV2VGVtcy11UzBVcnhvNlptVTRjMWlfQS1fRGVhdHBqWTZHT1NKeGlZQ3FqQ2hmSHVTbl9VRHhyaEFfOG45amgyVFQ4OWFvUC1IM21HRHp4M0pFUTNNTnpVeVlDZXZGU0hlbExrY3prNzdVSUpBbTBoQWdhRGR6cnd4NHZpVW5feEE2NWI5Rmw2bFp2c2ExUg?oc=5",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-25T11:25:00.000Z",
+   "source": "The Star",
+   "feedId": "gnews-star",
+   "topic": "malaysia",
+   "hasBody": false,
+   "top": false
+  },
+  {
    "id": "f1c0e34c91408eac",
    "title": "With Gaza’s Christian population nearly halved, Christmas prayers turn to peace and survival",
    "link": "https://www.malaymail.com/news/world/2026/12/25/with-gazas-christian-population-nearly-halved-christmas-prayers-turn-to-peace-and-survival/248485",
@@ -1783,6 +2561,19 @@
    "feedId": "malaymail",
    "topic": "malaysia",
    "hasBody": true,
+   "top": false
+  },
+  {
+   "id": "cb4f68a677b55b7b",
+   "title": "Chinese state think tank accuses US-backed rivals of secret talks over High Seas Treaty",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcmstbUtOc1EyZG16OWpDZ1hVMTZOVUdMMjBycXRSRW8zUFhYQll0MGlkWkJSdllxNEJOREJ2QXZOZjlud09BWnE2dl82SUwta09seFZ1QWdreS1uUG1EdmNHYmlBRldzdnFsS2E4cmx4NHhJMjE2T2lma2ZsZVRtTGlHSHVrcHhoNHRWZ0tlQ2VOZ1pmUHNBWW9pSm9NTDRHdk9lYU5jN3ZKUzZibVlaenZXa1ZWRlJBWjJuS0F6UDYzS0tEd1pKNFY3T2ZEbEVEMVNwZFlmT1FkWG41ZzhEY2x2dEQ?oc=5",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-25T11:23:00.000Z",
+   "source": "The Star",
+   "feedId": "gnews-star",
+   "topic": "malaysia",
+   "hasBody": false,
    "top": false
   },
   {
@@ -1809,19 +2600,6 @@
    "feedId": "malaymail",
    "topic": "malaysia",
    "hasBody": true,
-   "top": false
-  },
-  {
-   "id": "0324b3032473d836",
-   "title": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
-   "link": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss",
-   "summary": "Police say 51 Russians, including three this month, associated with $13bn Rooppur nuclear project have died since 2017.",
-   "image": "",
-   "published": "2026-12-25T11:17:31.000Z",
-   "source": "Al Jazeera",
-   "feedId": "aljazeera",
-   "topic": "world",
-   "hasBody": false,
    "top": false
   },
   {
@@ -1860,6 +2638,19 @@
    "source": "Channel NewsAsia",
    "feedId": "cna",
    "topic": "world",
+   "hasBody": false,
+   "top": false
+  },
+  {
+   "id": "99a9afcbd53a70df",
+   "title": "Delhi-bound SIA flight returns to Changi Airport due to technical issue with landing gear door",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOTM3WDFtVjVQSDlaMUxUSlBfaWVrMFY5OE9Kb0o4MWh0Q05yb3I4R2ZrbUh5d2ZseGtMSmczb0c4dW9GWUVfV3M3Qmg2YzdCeVJicjdFUXBQckRFSjJKV3lWRzNON1Nrek1IUUF4aTBXSDd4b2h5WUJFbmVVVXMyMjc3QlBUMTRpWnk0cjVFQUZ3bUdFQkwwWEZrTE8xQXppY0NkUHExb0xxd0RRcG9CYzdZaHBNWkxxMFNCelg4V3c0c01LamVrd1RLOEZucVpLVE9DUS1vSWppSVBLY3VPR1hmMXBpZjd1V0IzdnZB?oc=5",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-25T11:07:00.000Z",
+   "source": "The Star",
+   "feedId": "gnews-star",
+   "topic": "malaysia",
    "hasBody": false,
    "top": false
   },
@@ -1955,19 +2746,6 @@
    "top": false
   },
   {
-   "id": "40657127f391b0e1",
-   "title": "iShares Morningstar Growth ETF (ILCG.N) | Stock Price & Latest News",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE12a0NseUR2Y2tPcFpwaWhLc3ZYNk5oMkFnRWtXN0VaTjg5blYzY0lCeXJjZmNPQXNFby1ONjd0YmlTUERSajZsdjVvdE1STWhtdVNDNTlLS2M?oc=5",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-25T10:59:34.000Z",
-   "source": "Reuters",
-   "feedId": "gnews-reuters-markets",
-   "topic": "investments",
-   "hasBody": false,
-   "top": false
-  },
-  {
    "id": "58423f0693eb22bb",
    "title": "Bank Islam Extends Branch Hours To 6pm Amid Online Banking Disruptions",
    "link": "https://www.businesstoday.com.my/2026/12/25/bank-islam-extends-branch-hours-to-6pm-amid-online-banking-disruptions/?utm_source=rss&utm_medium=rss&utm_campaign=bank-islam-extends-branch-hours-to-6pm-amid-online-banking-disruptions",
@@ -1990,32 +2768,6 @@
    "source": "The Guardian",
    "feedId": "guardian-world",
    "topic": "world",
-   "hasBody": true,
-   "top": false
-  },
-  {
-   "id": "07590f0cc8522247",
-   "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
-   "link": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
-   "summary": "Tensions mount as authorities reinforce border security over possible return of ousted PM from India.",
-   "image": "",
-   "published": "2026-12-25T10:48:41.000Z",
-   "source": "Al Jazeera",
-   "feedId": "aljazeera",
-   "topic": "world",
-   "hasBody": false,
-   "top": false
-  },
-  {
-   "id": "cc1881bf40d7c9cb",
-   "title": "NFL playoff race: Rams put their season on the line in Seattle on Christmas Day",
-   "link": "https://www.theguardian.com/sport/2026/dec/25/nfl-playoff-race-rams-seahawks-broncos-chiefs-dolphins",
-   "summary": "A Christmas Day win would put the Rams level with Seattle in the race for the NFC’s final wildcard spot. Defeat would all but end their playoff hopes Super Bowl prequels, looks into thrilling post-Christmas futures, 49ers v Chiefs. It all looked so promising.…",
-   "image": "https://i.guim.co.uk/img/media/5111b8e1f1249d8fa927f9c0eb2f6274fc5b6603/278_0_2775_2220/master/2775.jpg?width=700&quality=85&auto=format&fit=max&s=fbc00fbfb95ffd00a2720eb59e2fcadf",
-   "published": "2026-12-25T10:45:50.000Z",
-   "source": "The Guardian",
-   "feedId": "guardian-sport",
-   "topic": "sport",
    "hasBody": true,
    "top": false
   },
@@ -2124,15 +2876,15 @@
    "top": false
   },
   {
-   "id": "29664d947a7f060c",
-   "title": "Anger after Israeli officers take selfie with unconscious Palestinian woman",
-   "link": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian?traffic_source=rss",
-   "summary": "A viral photo of Israeli border police officers with a slumped Palestinian woman renews scrutiny of abusive posts.",
+   "id": "3009c153dc0a6ce4",
+   "title": "4H6f.TRE%5EK19 - | Stock Price & Latest News",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT19GSHNDQkNkQk93TGJTNkN4R3dLdlJUd29tczFoclBmNUQ4cjhmZk1fRFhVT2YxTWtCX3NzNDVHNHUydG5nZDBtbUZMUTZoM1dfVzE3QmZUV3lKRzVZYmpKaEZUTkh0Z28xaWx2RjhrakFRWGZoalBpM3luRmhBVnZBMmJVUjd0cC04am5lNA?oc=5",
+   "summary": "",
    "image": "",
-   "published": "2026-12-25T10:37:24.000Z",
-   "source": "Al Jazeera",
-   "feedId": "aljazeera",
-   "topic": "world",
+   "published": "2026-12-25T10:35:18.000Z",
+   "source": "Reuters",
+   "feedId": "gnews-reuters-markets",
+   "topic": "investments",
    "hasBody": false,
    "top": false
   },
@@ -2280,19 +3032,6 @@
    "top": false
   },
   {
-   "id": "2fca04b5453e7d42",
-   "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
-   "link": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
-   "summary": "Sudan's army says it thwarted an RSF cross-border attack near the Ethiopian border, escalating tensions in the region.",
-   "image": "",
-   "published": "2026-12-25T10:04:12.000Z",
-   "source": "Al Jazeera",
-   "feedId": "aljazeera",
-   "topic": "world",
-   "hasBody": false,
-   "top": false
-  },
-  {
    "id": "afbdd28a04c5217d",
    "title": "Asa Tribe to miss rest of England’s Test series in South Africa after eye surgery",
    "link": "https://www.theguardian.com/sport/2026/dec/25/asa-tribe-out-england-test-series-in-south-africa-eye-surgery",
@@ -2358,19 +3097,6 @@
    "top": false
   },
   {
-   "id": "4e1197f97e6be026",
-   "title": "I advised King to accept Ahmad Zahid's resignation, says Anwar",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYm5Uc3ptcHFDN1BIR2tDX3R1SnlOaGhHOF9PR2JQazBOWi1yUmEyUGpiekhXQ2ktQ2pJN1YySkdlMkp6NmMzZmpobUd0RUpqekwxRUE0ZkNaZzFkQVVfUTZaczB6c3IteVVlbEtPQXlmc2xMcFJFcGZiWmFnMmdZSUFSZE5xZHpHWUhNeG15b0tiM1NjaVlXMUhpb3B6ZzI4STJ0b3hfc1lxU1ZTUlR2ejdFWQ?oc=5",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-25T09:59:00.000Z",
-   "source": "The Star",
-   "feedId": "gnews-star",
-   "topic": "malaysia",
-   "hasBody": false,
-   "top": false
-  },
-  {
    "id": "ac36bf2b4fb9e4be",
    "title": "Japan residents sue GLP to halt data centre project, first suit against developer",
    "link": "https://www.channelnewsasia.com/business/japan-residents-sue-glp-halt-data-centre-project-first-suit-against-developer-6736911",
@@ -2397,19 +3123,6 @@
    "top": false
   },
   {
-   "id": "9116fce901327856",
-   "title": "Israel finds its military most likely killed captive soldier in Gaza",
-   "link": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
-   "summary": "Sergeant Tamir Nimrodi was killed on October 9, 2023, during indiscriminate bombing of Gaza by Israeli forces.",
-   "image": "",
-   "published": "2026-12-25T09:54:06.000Z",
-   "source": "Al Jazeera",
-   "feedId": "aljazeera",
-   "topic": "world",
-   "hasBody": false,
-   "top": false
-  },
-  {
    "id": "cc83c653663b361e",
    "title": "‘He lost confidence in me’: Anwar explains why he advised King to accept Zahid’s resignation",
    "link": "https://www.malaymail.com/news/malaysia/2026/12/25/he-lost-confidence-in-me-anwar-explains-why-he-advised-king-to-accept-zahids-resignation/248477",
@@ -2423,19 +3136,6 @@
    "top": false
   },
   {
-   "id": "01a3a6fa05bd9764",
-   "title": "Dara, Amoi and Kelat in good care under Tennoji Zoo, says MPT",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX04wdzE2bWtjX3FlbGRqbHNWWF9QcUxEdXd3cEYwMW4yY2NPYVppUEdSX2NwVWl6QlRMNjcxUXZRR2Jjc0hLa2ZuOG9hNXRoOXBZZGN3VENJQWNvSkZxbmFyLVRTUzJtWC1RVm9tTFlOR3pwNExicEstUk10eG5xMUZwT1h0T2w4dmRXaTc3Z1lJQk14VWhJREFWUG9Ja2dzODlibFF6RHZkc3Y3UVE?oc=5",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-25T09:52:00.000Z",
-   "source": "The Star",
-   "feedId": "gnews-star",
-   "topic": "malaysia",
-   "hasBody": false,
-   "top": false
-  },
-  {
    "id": "c580f48cb39240a8",
    "title": "Anwar vows tougher crackdown on abuse of power, warns against favouritism in contracts and scholarships",
    "link": "https://www.malaymail.com/news/malaysia/2026/12/25/anwar-vows-tougher-crackdown-on-abuse-of-power-warns-against-favouritism-in-contracts-and-scholarships/248476",
@@ -2445,19 +3145,6 @@
    "source": "Malay Mail",
    "feedId": "malaymail",
    "topic": "malaysia",
-   "hasBody": true,
-   "top": false
-  },
-  {
-   "id": "a0c719b424e027fa",
-   "title": "Several UK festive swims cancelled over new water safety guidelines",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines",
-   "summary": "Events in Carmarthenshire, Newquay and Cumbria reference changes to RNLI guidance on organised events Several festive swims have been cancelled because of new water safety guidelines following fatalities at similar events last year. Swims in Carmarthenshire,…",
-   "image": "https://i.guim.co.uk/img/media/2f85c038ce6027caf02c456d83e3df2ede3d2aed/501_0_4483_3587/master/4483.jpg?width=700&quality=85&auto=format&fit=max&s=46f6865297a4b2adc4aced40584ffb57",
-   "published": "2026-12-25T09:45:58.000Z",
-   "source": "The Guardian",
-   "feedId": "guardian-world",
-   "topic": "world",
    "hasBody": true,
    "top": false
   },
@@ -2475,6 +3162,19 @@
    "top": false
   },
   {
+   "id": "9cf246e0772a4eb8",
+   "title": "3490.TWO%5EJ07 - | Stock Price & Latest News",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOUtrSFcya1ZsTWh6NDBNWWZjazRoemVFaDdkeFV2VUpHbmZFZGxwOV9Hd1FueXVPNm9PbFVpVnhjVTJKeHBORUJCQUVEcUZIc3AzVTVvQ0p0WVI3YTZ5TTJrdFlhOFVLMVlsVThLZ29yY0hNX283d0t4T2dNX3AybXltTUlqQQ?oc=5",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-25T09:42:21.000Z",
+   "source": "Reuters",
+   "feedId": "gnews-reuters-markets",
+   "topic": "investments",
+   "hasBody": false,
+   "top": false
+  },
+  {
    "id": "6c20b9e483b1f8a7",
    "title": "Japan says data of 300,000 people exposed after cyberattack",
    "link": "https://www.freemalaysiatoday.com/category/business/2026/12/25/japan-says-data-of-300-000-people-exposed-after-cyberattack",
@@ -2488,19 +3188,6 @@
    "top": false
   },
   {
-   "id": "80c2e96da0217989",
-   "title": "EdgeUP: Ageing Population: What's the plan?",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsNVlPU09zRjNXOUdfRTU4dmkxYXNNX0dtOWM3eWlCYWxyV3BKaU9YVXMxZUgybW43Zk83czN0UDluSzJNMkczR09keW9FMlZnSzM5T3BZWmVzdnQ5T0V6UVYzOXo0dkRu?oc=5",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-25T09:36:49.000Z",
-   "source": "The Edge Malaysia",
-   "feedId": "gnews-edge",
-   "topic": "business",
-   "hasBody": false,
-   "top": false
-  },
-  {
    "id": "55b9c48bce33def2",
    "title": "Shorter PSL season, family time lure Marsh away from IPL",
    "link": "https://www.channelnewsasia.com/sport/shorter-psl-season-family-time-lure-marsh-away-ipl-6736891",
@@ -2509,19 +3196,6 @@
    "published": "2026-12-25T09:33:10.000Z",
    "source": "Channel NewsAsia",
    "feedId": "cna",
-   "topic": "world",
-   "hasBody": false,
-   "top": false
-  },
-  {
-   "id": "6702bd3f6996b83c",
-   "title": "The language of Jesus, on the lips of Syria’s children",
-   "link": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss",
-   "summary": "In Syria's mountains, Christians and Muslims are striving to keep their shared language alive.",
-   "image": "",
-   "published": "2026-12-25T09:28:42.000Z",
-   "source": "Al Jazeera",
-   "feedId": "aljazeera",
    "topic": "world",
    "hasBody": false,
    "top": false
@@ -2592,32 +3266,6 @@
    "top": false
   },
   {
-   "id": "0bca5fb4ff850ddb",
-   "title": "Japan says 300,000 people’s data may have been exposed in cyberattack on govt portal",
-   "link": "https://www.malaymail.com/news/world/2026/12/25/japan-says-300000-peoples-data-may-have-been-exposed-in-cyberattack-on-govt-portal/248474",
-   "summary": "TOKYO, Dec 25 — Japan said today that the personal data of around 300,000 people may have been exposed following a cyber...",
-   "image": "https://www.malaymail.com/malaymail/uploads/images/2026/12/25/381516.webp",
-   "published": "2026-12-25T09:07:00.000Z",
-   "source": "Malay Mail",
-   "feedId": "malaymail",
-   "topic": "malaysia",
-   "hasBody": true,
-   "top": false
-  },
-  {
-   "id": "3936d5567ffc793b",
-   "title": "Syrians celebrate Christmas amid instability",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss",
-   "summary": "Christian Syrians celebrate Christmas in Damascus, hoping for peace and stability",
-   "image": "",
-   "published": "2026-12-25T09:00:52.000Z",
-   "source": "Al Jazeera",
-   "feedId": "aljazeera",
-   "topic": "world",
-   "hasBody": false,
-   "top": false
-  },
-  {
    "id": "3fc16604d8d31674",
    "title": "Major Accident On North-South Highway Causes 20km Traffic Jam",
    "link": "https://www.businesstoday.com.my/2026/12/25/major-accident-on-north-south-highway-causes-20km-traffic-jam/?utm_source=rss&utm_medium=rss&utm_campaign=major-accident-on-north-south-highway-causes-20km-traffic-jam",
@@ -2631,32 +3279,6 @@
    "top": false
   },
   {
-   "id": "8d45013ebd92b801",
-   "title": "Sheikh Hasina’s planned return to Bangladesh revives trauma of 2024 uprising that killed 1,400",
-   "link": "https://www.malaymail.com/news/world/2026/12/25/sheikh-hasinas-planned-return-to-bangladesh-revives-trauma-of-2024-uprising-that-killed-1400/248473",
-   "summary": "BENAPOLE (Bangladesh), Dec 25 — Residents in a Bangladesh border district today feared fresh anarchy and violence as ous...",
-   "image": "https://www.malaymail.com/malaymail/uploads/images/2026/12/25/381514.webp",
-   "published": "2026-12-25T08:56:00.000Z",
-   "source": "Malay Mail",
-   "feedId": "malaymail",
-   "topic": "malaysia",
-   "hasBody": true,
-   "top": false
-  },
-  {
-   "id": "03627e1dded9090f",
-   "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
-   "link": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
-   "summary": "The US president says he will sign into law a sweeping overhaul of export controls prompted by the Nvidia scandal.",
-   "image": "",
-   "published": "2026-12-25T08:54:51.000Z",
-   "source": "Al Jazeera",
-   "feedId": "aljazeera",
-   "topic": "world",
-   "hasBody": false,
-   "top": false
-  },
-  {
    "id": "bafa0af69287cc15",
    "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
    "link": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
@@ -2666,58 +3288,6 @@
    "source": "The Guardian",
    "feedId": "guardian-world",
    "topic": "world",
-   "hasBody": true,
-   "top": false
-  },
-  {
-   "id": "a049fede487065f9",
-   "title": "Pope Leo XIV calls for peace around the world at Christmas mass",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss",
-   "summary": "Pope Leo XIV delivered a message of hope and peace during Christmas Eve Mass",
-   "image": "",
-   "published": "2026-12-25T08:49:21.000Z",
-   "source": "Al Jazeera",
-   "feedId": "aljazeera",
-   "topic": "world",
-   "hasBody": false,
-   "top": false
-  },
-  {
-   "id": "6990f5cb2b0c80d6",
-   "title": "A Christmas of grief for Venezuela families six months after earthquake",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss",
-   "summary": "Six months after deadly earthquakes, Venezuelan families returned to the ruins on Christmas Eve to remember loved ones.",
-   "image": "",
-   "published": "2026-12-25T08:46:24.000Z",
-   "source": "Al Jazeera",
-   "feedId": "aljazeera",
-   "topic": "world",
-   "hasBody": false,
-   "top": false
-  },
-  {
-   "id": "f2812614846164a2",
-   "title": "Cockfighting birds seized in RM170,000 smuggling bust off Sabah coast",
-   "link": "https://www.malaymail.com/news/malaysia/2026/12/25/cockfighting-birds-seized-in-rm170000-smuggling-bust-off-sabah-coast/248471",
-   "summary": "LAHAD DATU, Dec 25 — The Malaysian Maritime Enforcement Agency (MMEA) seized 155 Philippine-breed fighting cocks that we...",
-   "image": "https://www.malaymail.com/malaymail/uploads/images/2026/12/25/381511.webp",
-   "published": "2026-12-25T08:45:00.000Z",
-   "source": "Malay Mail",
-   "feedId": "malaymail",
-   "topic": "malaysia",
-   "hasBody": true,
-   "top": false
-  },
-  {
-   "id": "73595d0fd200dde1",
-   "title": "Man linked to string of Dungun break-ins nabbed in Rantau Panjang",
-   "link": "https://www.malaymail.com/news/malaysia/2026/12/25/man-linked-to-string-of-dungun-break-ins-nabbed-in-rantau-panjang/248470",
-   "summary": "DUNGUN, Dec 25 — A man suspected of being involved in three housebreaking incidents in Dungun last November and this mon...",
-   "image": "https://www.malaymail.com/malaymail/uploads/images/2026/12/25/381512.webp",
-   "published": "2026-12-25T08:45:00.000Z",
-   "source": "Malay Mail",
-   "feedId": "malaymail",
-   "topic": "malaysia",
    "hasBody": true,
    "top": false
   },
@@ -2744,19 +3314,6 @@
    "source": "Business Today",
    "feedId": "businesstoday-my",
    "topic": "business",
-   "hasBody": true,
-   "top": false
-  },
-  {
-   "id": "0d60d043ac7fc1aa",
-   "title": "Anwar reaffirms Malaysia’s support for Myanmar peace process in call with Min Aung Hlaing",
-   "link": "https://www.malaymail.com/news/malaysia/2026/12/25/anwar-reaffirms-malaysias-support-for-myanmar-peace-process-in-call-with-min-aung-hlaing/248469",
-   "summary": "KUALA LUMPUR, Dec 25 — Prime Minister Datuk Seri Anwar Ibrahim has reaffirmed Malaysia’s continued commitment to support...",
-   "image": "https://www.malaymail.com/malaymail/uploads/images/2026/12/25/381510.webp",
-   "published": "2026-12-25T08:42:00.000Z",
-   "source": "Malay Mail",
-   "feedId": "malaymail",
-   "topic": "malaysia",
    "hasBody": true,
    "top": false
   },
@@ -2820,22 +3377,9 @@
    "image": "https://www.malaymail.com/malaymail/uploads/images/2026/12/25/381508.webp",
    "published": "2026-12-25T08:30:00.000Z",
    "source": "Malay Mail",
-   "feedId": "malaymail",
-   "topic": "malaysia",
+   "feedId": "malaymail-money",
+   "topic": "finance",
    "hasBody": true,
-   "top": false
-  },
-  {
-   "id": "95055d3faa00a990",
-   "title": "Why is Sheikh Hasina's planned return to Bangladesh contentious?",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTzhvSzhfaC1yNVRqd2o1aENBMkxTMXItdGpRTTRtWGFpNWVPXzdKMExxd3NzWXI2VF9pb1FxOUhodVJyZzVqMi05NHI5MDNyMlFibHAwcjFxY0lPS3Fkc1V4VUtNZTc4enFFNzUtZ3RHanRZM2VFSy1XMXdCU0NmM2lkU183RkU1ekU2LWNoVzd4MllGWUFMUlN3NkFsdS0xTzl4R3E1UDlBM0tIZTk2aXlQMA?oc=5",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-25T08:29:00.000Z",
-   "source": "The Star",
-   "feedId": "gnews-star",
-   "topic": "malaysia",
-   "hasBody": false,
    "top": false
   },
   {
@@ -2878,19 +3422,6 @@
    "top": false
   },
   {
-   "id": "4f8d95e0b40ee9cb",
-   "title": "In Argentina and beyond, IMF surcharges are undermining democracy",
-   "link": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss",
-   "summary": "The IMF’s punitive lending fees deepen austerity, harm public services and fuel repression in indebted countries.",
-   "image": "",
-   "published": "2026-12-25T08:15:01.000Z",
-   "source": "Al Jazeera",
-   "feedId": "aljazeera",
-   "topic": "world",
-   "hasBody": false,
-   "top": false
-  },
-  {
    "id": "3477b5887e445ecc",
    "title": "What is it like to play sport on Christmas Day?",
    "link": "https://www.bbc.co.uk/sport/articles/cqrmm2m1422jo?at_medium=RSS&at_campaign=rss",
@@ -2900,32 +3431,6 @@
    "source": "BBC Sport",
    "feedId": "bbc-sport",
    "topic": "sport",
-   "hasBody": false,
-   "top": false
-  },
-  {
-   "id": "654ab606c5a7793b",
-   "title": "Southbound lanes reopen on NSE near Ipoh after trailer accident",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaFp5RnIyLWowTHViUGVhNGg1TWtYT2ozSVdRZnQ0NWEtYWotQ2lBa0dfbllQXzdySlp5MHBRN2pzbEJxVVJ0eGFMSzJCNjRrZlYwamlMM3M5aUNqcklOQ21naS1ISFdVR01oSDI5UHNqVWtEWnQ4ZzliazFSN00tN1hhNU5LTWQyd2tSMHcxYTI4LV9DTjI3UlBuUHJIeVN3VlEtWjJKMXZSU0xNU1czT3pOUQ?oc=5",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-25T08:13:00.000Z",
-   "source": "The Star",
-   "feedId": "gnews-star",
-   "topic": "malaysia",
-   "hasBody": false,
-   "top": false
-  },
-  {
-   "id": "686024ecd9d9484f",
-   "title": "Christmas is becoming a luxury for too many Africans",
-   "link": "https://www.aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans?traffic_source=rss",
-   "summary": "Despite economic growth, African families are struggling to put food on the table and reunite with loved ones.",
-   "image": "",
-   "published": "2026-12-25T08:06:18.000Z",
-   "source": "Al Jazeera",
-   "feedId": "aljazeera",
-   "topic": "world",
    "hasBody": false,
    "top": false
   },
@@ -3060,45 +3565,6 @@
    "top": false
   },
   {
-   "id": "367f74ba71963dae",
-   "title": "Two tankers collide off South Korea’s southwestern coast, causing oil spill",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdTRLeWxWTXNlNnR2ZXBzTEowUHUzNDN2MmVaOVpSbEw0N3drRVpGSy0zUGRUMDBrNHBqdDNKcnJGQWZCbVJURWNvRVBTT0lQUVBBS3BkM1ltUDJsUWhjSWlKMjA5SVNDUkxhZ2M4bzN0M1VtMWFQLTZDWnZDZUJQWkk4YllRSXNzaFVJLUZRQTYwSmZ1M2NreFk2UXRDaHhycWNlU215eE5VRW5NVXBoMHU1N0xFZENHUGZ5SzZmMEFGVHFrTVVtclFuLW5LanVQY3c?oc=5",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-25T07:36:00.000Z",
-   "source": "The Star",
-   "feedId": "gnews-star",
-   "topic": "malaysia",
-   "hasBody": false,
-   "top": false
-  },
-  {
-   "id": "4b1be7182c2a0aae",
-   "title": "A most eventful end to 2026",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWDU4dnBHQ2FRZDlNdzNWTE9seHVhUXRKNjUxV1loX01IUXo1Q002dzhEUGVOTG1FZXpxTngzRUFtRGN3dU10MGMxQkZGLWNiWGFwaUdwRXluajZBaG5BWmxNV2Mwc0VXbF95YThfRmNuRmczZ01YNHNDelNqVlp2YTZaSFJXTnNtZ01sUw?oc=5",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-25T07:30:47.000Z",
-   "source": "The Star",
-   "feedId": "gnews-star",
-   "topic": "malaysia",
-   "hasBody": false,
-   "top": false
-  },
-  {
-   "id": "d7edd61df32f907d",
-   "title": "How victims of CTE bus incident can seek compensation for vehicle damage and injuries",
-   "link": "https://www.channelnewsasia.com/singapore/cte-bus-incident-police-chase-insurance-claims-compensation-victims-injuries-6736226",
-   "summary": "Insurance experts and lawyers tell CNA why vehicle repair costs may be harder to recover than compensation for injuries.",
-   "image": "https://dam.mediacorp.sg/image/upload/s--iDl7aGxL--/c_crop,h_1107,w_1969,x_1,y_234/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/24/bus-rampage-1.jpg?itok=VaUVDYKY",
-   "published": "2026-12-25T07:30:00.000Z",
-   "source": "Channel NewsAsia",
-   "feedId": "cna",
-   "topic": "world",
-   "hasBody": false,
-   "top": false
-  },
-  {
    "id": "4be092edc22d7b17",
    "title": "'Even president hasn't said anything', Johari hits back at claims his Umno membership revoked",
    "link": "https://www.malaysiakini.com/news/917190-even-president-hasnt-said-anything-johari-hits-back-at-claims-his-umno-membership-revoked",
@@ -3138,6 +3604,19 @@
    "top": false
   },
   {
+   "id": "308376e47933f6a2",
+   "title": "CAHMEUR.PAp%5ED13 - | Stock Price & Latest News",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUUNuLWxZaEppVFp4Zk5LRTVlUkUtT3plM1F6NTZVQVNBUVR5a1g3aVJNQ0lGU0JSUU1Kckd4SzAyYXNxZlpEUWQzNld0Tm13TzdXQjJjdWdjTC1mQmlwNWR3VnNBenNRMGRYTWY4ZF9xWlFZVU1hUngwaFFJaS1hSXo5Qk1kZw?oc=5",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-25T07:05:59.000Z",
+   "source": "Reuters",
+   "feedId": "gnews-reuters-markets",
+   "topic": "investments",
+   "hasBody": false,
+   "top": false
+  },
+  {
    "id": "657e009d91b7cbc7",
    "title": "2026: a year in political cartoons – from a slithering Nigel Farage to the rise of AI | Martin Rowson, Ella Baron, Ben Jennings and Nicola Jennings",
    "link": "https://www.theguardian.com/commentisfree/2026/dec/25/2026-year-political-cartoons-nigel-farage-rise-ai",
@@ -3148,32 +3627,6 @@
    "feedId": "guardian-opinion",
    "topic": "opinion",
    "hasBody": true,
-   "top": false
-  },
-  {
-   "id": "32eb6c0b2ba3eeab",
-   "title": "Ask The Expert: What you need to know about styling tools and haircare",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbXR3M0tKaDJVUU4zNnUzcEFmZmtZNDJjM1ZUYktSeWNGZ1FhYkRtRVpfLWlWclRSVnlac0QxSWcwb3dkclZKdHNmS1hsVmFFaGpMZmRvZkQ5X1BKWjBHcExXampGNXljdUpFOUhMc1d0a3U1WmI5WjNybHFzOUpOMVI5TFkyNEtIeGx0OXpLQ3ROTVA1NC0wQ25hR2s3UFNZNEJsYndKODJFS2ZhNk9Ra2pOb1ZTRnU3WXFCQjk3Mzg?oc=5",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-25T07:00:00.000Z",
-   "source": "The Star",
-   "feedId": "gnews-star",
-   "topic": "malaysia",
-   "hasBody": false,
-   "top": false
-  },
-  {
-   "id": "5477bc2d67417531",
-   "title": "Australia's Sydney shivers through coldest Christmas in years",
-   "link": "https://www.channelnewsasia.com/sustainability/australia-east-coast-coldest-christmas-storms-6736631",
-   "summary": "A rare summer chill swept through Sydney, after Christmas Eve rain and a coastal low pressure system made 17°C feel like 13°C.",
-   "image": "https://dam.mediacorp.sg/image/upload/s--oro9fRRb--/c_crop,h_449,w_799,x_1,y_42/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-25T001415Z_1_LYNXMPEMBO00H_RTROPTP_3_AUSTRALIA-WEATHER.JPG?itok=sdFSiQF-",
-   "published": "2026-12-25T06:55:00.000Z",
-   "source": "Channel NewsAsia",
-   "feedId": "cna",
-   "topic": "world",
-   "hasBody": false,
    "top": false
   },
   {
@@ -3197,35 +3650,9 @@
    "image": "https://dam.mediacorp.sg/image/upload/s--FXC6H6jO--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-10T073322Z_1_LYNXMPEMB90M6_RTROPTP_3_GLOBAL-MARKETS-ASIA-OPEN.JPG?itok=KwCYFNjZ",
    "published": "2026-12-25T06:27:00.000Z",
    "source": "Channel NewsAsia",
-   "feedId": "cna",
-   "topic": "world",
+   "feedId": "cna-business",
+   "topic": "finance",
    "hasBody": false,
-   "top": false
-  },
-  {
-   "id": "b8d2623863a83972",
-   "title": "In today’s digital world, will you click wisely?",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaXQzV1BtTThicXBLQWFmMWp0RWo5cmpnMGpJOFhFSkkxcW5PbnVka2RsUlBhVTJ5MzlxMmctd1hkdTBRdmpjSnV3RXRCZkZ6UmxUU1k0dy1EaURsVGxzUXZYQVY4S1l0d1RtYzRtY2xKTmRqWFRpeEJVZlFyOVNvaWpwemFrQ1BEekU4QWhILUVsQThZTTVfbjJyVUw5X09N?oc=5",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-25T06:24:05.000Z",
-   "source": "The Star",
-   "feedId": "gnews-star",
-   "topic": "malaysia",
-   "hasBody": false,
-   "top": false
-  },
-  {
-   "id": "5a4a6e44eceee97a",
-   "title": "Marvin Harrison Jr’s late touchdown lifts Texans past Eagles in rain-soaked Philly",
-   "link": "https://www.theguardian.com/sport/2026/dec/25/houston-texans-philadelphia-eagles-marvin-harrison-jr-nfl-christmas-eve",
-   "summary": "Houston beat Philadelphia 17-13 on Christmas Eve Stroud finds Harrison for winner with 46 seconds left Eagles sink to fourth straight loss before sparse crowd A chance to win on the road in a dreary, sloppy game in front of not much more than a few thousand…",
-   "image": "https://i.guim.co.uk/img/media/cf18ff325e2ce672d7b9e4bfaeee1a7911bd3bf0/321_0_3204_2564/master/3204.jpg?width=700&quality=85&auto=format&fit=max&s=c71d0ae2625cd7a64c6f41fca140211f",
-   "published": "2026-12-25T06:19:46.000Z",
-   "source": "The Guardian",
-   "feedId": "guardian-sport",
-   "topic": "sport",
-   "hasBody": true,
    "top": false
   },
   {
@@ -3301,8 +3728,8 @@
    "image": "https://dam.mediacorp.sg/image/upload/s--4Aq6HXYE--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-25T054318Z_1_LYNXMPEMBO05J_RTROPTP_3_INCRED-HOLDINGS-IPO.JPG?itok=4bEXTkAi",
    "published": "2026-12-25T05:43:18.000Z",
    "source": "Channel NewsAsia",
-   "feedId": "cna",
-   "topic": "world",
+   "feedId": "cna-business",
+   "topic": "finance",
    "hasBody": false,
    "top": false
   },
@@ -3317,19 +3744,6 @@
    "feedId": "guardian-world",
    "topic": "world",
    "hasBody": true,
-   "top": false
-  },
-  {
-   "id": "25eb72cdf0e5ba22",
-   "title": "QuickCheck: Has the 2027 school session been postponed to Jan 19?",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVzljYU80cmVxREticTg3VFJ5Q00zZXhMRm13dFZjeXNZVXJDdVVhR0sxOF8yOWhLcUJ3Z2NRUmtMTFJGY0JzUVg5ZzdCbFB3dzlodE1OQjdKR2VKVW90OF82NlFDWFcxYy1CbmRyRVRWRld4NVkyU2pNRzlBVVFGUXozSGpqRF9qa2IyZmF0d01qRk5nSXl6TFl3U0RqLXpjOU51eHJfU2V5QzdlWmc3Wm5xd1Q5bE11NGc?oc=5",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-25T05:01:00.000Z",
-   "source": "The Star",
-   "feedId": "gnews-star",
-   "topic": "malaysia",
-   "hasBody": false,
    "top": false
   },
   {
@@ -3424,32 +3838,6 @@
    "top": false
   },
   {
-   "id": "1a5229243dbf4087",
-   "title": "Japan plans $2.3 billion rare earth push at remote Pacific island",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQXpPOHU2elpYampkZ1VjekNKMmk2QXpXU2tiaGhZZVN6SUZTOWpsTTVwQUh0dGFwU194WG9QTGN0bXdJMHRieldEYmZ1SkFZQnNhSHZ2Z1haS25jN2JlS0ltWU5WRVFuMHFHb05KWW1kT1E2MmxPUFNmdk9XN1hFYlhQUlY1cFFhemU1eVdzRjVMUTZtLXNDNGJTakd2M2JSeHpYblRIM05DZUhaNXZUTWJfeEE3Mlk?oc=5",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-25T04:58:28.000Z",
-   "source": "Reuters",
-   "feedId": "gnews-reuters-markets",
-   "topic": "investments",
-   "hasBody": false,
-   "top": false
-  },
-  {
-   "id": "97ebdce099d2e749",
-   "title": "Thai November exports rise 29.7% on year, highest growth in over 5 years",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTUt4OVE3WFFMbzhUZ053b1lZNlFUblFNc2xFeF9OdVNZY3g2SUgtZ1kyUXJTanNNdGdqR3RvamRZdjU1MnFiTDBFR2t5MVB5ZmdHNThqcFUzMXFXUXlnRm1PZlF0c0lJalRVaHhReDZpb2dOT3NrYllEeFJ0MVBYS2kyemZPWVM2dVNPMVpBbjE4S3hsU1dyNjd5WDJrMjN4T3lmUnNpMTZvaUIwUl9uRFJR?oc=5",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-25T04:53:47.000Z",
-   "source": "Reuters",
-   "feedId": "gnews-reuters-markets",
-   "topic": "investments",
-   "hasBody": false,
-   "top": false
-  },
-  {
    "id": "568011b3249c9721",
    "title": "50 years of returning to Baitullah — A lifetime of prayers, blessings and gratitude",
    "link": "https://www.freemalaysiatoday.com/category/opinion/2026/12/25/50-years-of-returning-to-baitullah-a-lifetime-of-prayers-blessings-and-gratitude",
@@ -3515,19 +3903,6 @@
    "top": false
   },
   {
-   "id": "e165e4efb638bf7a",
-   "title": "QuickCheck: Are Santa's reindeer actually all female?",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWEhKVlJVb1dTZlJheWdCQXI4Yi1KVGpQWnZ1Sy1EVnFWaldfV2o5YVBrc3h1LVJmekhMcml6LXZrNExNSjB3MTlyY2U1UUZtb1otelp2LUozUmVZVndGNkxyQ1N0SlFDdnh5UENsRWc3RkNIQWExd0hVV3M2MmJMYkdnY2FhMk14clBGZFJMdm9Ma3RrS053M0tpN3FyU29rNzMzVXh0dXhqSy15?oc=5",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-25T04:12:00.000Z",
-   "source": "The Star",
-   "feedId": "gnews-star",
-   "topic": "malaysia",
-   "hasBody": false,
-   "top": false
-  },
-  {
    "id": "0c0aeed8ed6ac435",
    "title": "‘Harm our food sector’: European food producers outraged at US law allowing American ‘camembert’, ‘gorgonzola’",
    "link": "https://www.malaymail.com/news/money/2026/12/25/harm-our-food-sector-european-food-producers-outraged-at-us-law-allowing-american-camembert-gorgonzola/248432",
@@ -3538,32 +3913,6 @@
    "feedId": "malaymail-money",
    "topic": "finance",
    "hasBody": true,
-   "top": false
-  },
-  {
-   "id": "547c5d7fce3d1f1e",
-   "title": "Japan's record budget rides tax windfall, but long-term fiscal risks loom",
-   "link": "https://www.channelnewsasia.com/east-asia/japan-cabinet-approves-record-937-billion-dollar-budget-6736641",
-   "summary": "The 151.7 trillion yen budget underscores Sanae Takaichi's push to spur growth through public investment, defence spending and temporary tax relief.",
-   "image": "https://dam.mediacorp.sg/image/upload/s--2ncHJDyf--/c_crop,h_1125,w_2000,x_0,y_104/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/08/22/000_b64996h.jpg?itok=Q2ATu24Y",
-   "published": "2026-12-25T04:03:00.000Z",
-   "source": "Channel NewsAsia",
-   "feedId": "cna",
-   "topic": "world",
-   "hasBody": false,
-   "top": false
-  },
-  {
-   "id": "695821023143a6a3",
-   "title": "I volunteered to wrap Christmas gifts for charity thinking it would be easy. Here's what I learnt",
-   "link": "https://www.channelnewsasia.com/singapore/christmas-gift-wrapping-singapore-red-cross-charity-volunteering-6735606",
-   "summary": "What began as a quiet four-hour shift wrapping Christmas gifts for the Singapore Red Cross quickly became a test of speed and humility for CNA’s Nicole Lam.",
-   "image": "https://dam.mediacorp.sg/image/upload/s--ad0fBquk--/c_crop,h_1125,w_2000,x_0,y_72/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/24/ayt_2690.jpg?itok=nDEQtPmr",
-   "published": "2026-12-25T04:00:00.000Z",
-   "source": "Channel NewsAsia",
-   "feedId": "cna",
-   "topic": "world",
-   "hasBody": false,
    "top": false
   },
   {
@@ -3593,19 +3942,6 @@
    "top": false
   },
   {
-   "id": "d5e74cb48a40f8a9",
-   "title": "Woman recounts near miss with runaway bus during Singapore CTE rampage",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUVhNWkljNkJBR0I3ck1DR2pyS3F1NlNaalozZWQtamhnQWZBVW5LVXFZanRtQ3JOTjUxTktkNGtfMktabXVyYVFOcEg3UTN4V1VlT0hSZzYyM08zVTJ2d2tIRXRqazVKWGRIeE9valpJUHktUkJSMFZUZkxZTGhkTEt1Rl9NWGtJUzFPX3J4V09CUE5pdWs2RkVyb0JxRlNRMWM3dF9iRkkxcTdpcDNMYjNuZkdKOEZxOFVLcUZ2WldlSHpDWk54bWhJVjdoZw?oc=5",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-25T03:39:00.000Z",
-   "source": "The Star",
-   "feedId": "gnews-star",
-   "topic": "malaysia",
-   "hasBody": false,
-   "top": false
-  },
-  {
    "id": "5d1447cebc114078",
    "title": "Asian markets mixed as US-China trade truce offsets chip tensions",
    "link": "https://www.malaymail.com/news/money/2026/12/25/asian-markets-mixed-as-us-china-trade-truce-offsets-chip-tensions/248426",
@@ -3628,45 +3964,6 @@
    "source": "The Edge Malaysia",
    "feedId": "gnews-edge",
    "topic": "business",
-   "hasBody": false,
-   "top": false
-  },
-  {
-   "id": "9dc3c983d50b5d34",
-   "title": "Cummins, Hazlewood return to bolster Australia for Boxing Day test against New Zealand",
-   "link": "https://www.channelnewsasia.com/sport/cummins-hazlewood-return-bolster-australia-boxing-day-test-against-new-zealand-6736706",
-   "summary": "",
-   "image": "https://dam.mediacorp.sg/image/upload/s--M5HnnGIH--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-25T030809Z_1_LYNXMPEMBO03K_RTROPTP_3_CRICKET-TEST-ZAF-AUS.JPG?itok=bQ5PWT9m",
-   "published": "2026-12-25T03:08:09.000Z",
-   "source": "Channel NewsAsia",
-   "feedId": "cna",
-   "topic": "world",
-   "hasBody": false,
-   "top": false
-  },
-  {
-   "id": "c9575384fa9d4f7c",
-   "title": "Trump says weighing whether Cuba military action necessary: NBC",
-   "link": "https://www.channelnewsasia.com/world/donald-trump-weighing-cuba-military-action-necessary-nbc-6736626",
-   "summary": "Donald Trump said he will decide in the “next couple of weeks” whether military action against Cuba is necessary.",
-   "image": "https://dam.mediacorp.sg/image/upload/s--UVAsydgv--/c_crop,h_675,w_1200,x_0,y_32/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/25/afp-20261127-d8rk283-v1-midres-cubacastrodeathanniversary.jpg?itok=AwK2XMAk",
-   "published": "2026-12-25T03:03:00.000Z",
-   "source": "Channel NewsAsia",
-   "feedId": "cna",
-   "topic": "world",
-   "hasBody": false,
-   "top": false
-  },
-  {
-   "id": "01a5766ddf42b3df",
-   "title": "OpenAI reveals details on virtual wedding arranged by agents",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSkdRcGFjem5MS0xiemFmcVh0dm45Z1ozZzEzRHFfaHkzOEIwbUpBMWFpZXY5Mmx1Zkx1XzJQcG43ZFdhVkdiZ3llVXJtWXE2WkhUYkRhdndsakRVZDZVMGRRbVVkcmNlM3ItVVhLZGJJci05VWpwRzRXNVhLNTNrYmI4MHp3NFFYanYyWlhFYVVpbjRRa2d6QnphM2VvNVBYcXYzVHNkeldvT1dGd3BpenZGSQ?oc=5",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-25T03:00:00.000Z",
-   "source": "The Star",
-   "feedId": "gnews-star",
-   "topic": "malaysia",
    "hasBody": false,
    "top": false
   },
@@ -3749,19 +4046,6 @@
    "top": false
   },
   {
-   "id": "750a061208fbe15f",
-   "title": "Karl-Anthony Towns agrees to $220m extension with struggling champion New York Knicks",
-   "link": "https://www.theguardian.com/sport/2026/dec/24/karl-anthony-towns-new-york-knicks-contract-extension-nba",
-   "summary": "Six-time All-Star takes $56m less than maximum salary Four-year extension keeps center in New York until 2031 Defending NBA champions off to disappointing 15-15 start Karl-Anthony Towns has agreed to a four-year, $220m contract with the New York Knicks, a…",
-   "image": "https://i.guim.co.uk/img/media/404beef58ecb57f8012101531c1a6c5d3a058090/390_0_3879_3105/master/3879.jpg?width=700&quality=85&auto=format&fit=max&s=2f24f57d60e8d83470ed0d6b20962be9",
-   "published": "2026-12-25T02:25:18.000Z",
-   "source": "The Guardian",
-   "feedId": "guardian-sport",
-   "topic": "sport",
-   "hasBody": true,
-   "top": false
-  },
-  {
    "id": "9fd3357b37d60140",
    "title": "Seventeen new airlines expected to begin operations in Malaysia by year-end, lifting total to 85",
    "link": "https://www.malaymail.com/news/money/2026/12/25/seventeen-new-airlines-expected-to-begin-operations-in-malaysia-by-year-end-lifting-total-to-85/248418",
@@ -3827,19 +4111,6 @@
    "top": false
   },
   {
-   "id": "28b5a646281a80b9",
-   "title": "Essential Utilities Inc (A2A.F) | Stock Price & Latest News",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXeXRibjJxb0RubzVXOEpPTGljT2hMRTJucDlMRFZHQ1JLaUs2aHhHbU5ZbmNhdEdndFBmbUN4d3ZQdk81MHMtSDhPYVlSajlQU2tKeVVpWTk4WFBDbkZjdWhYMlNyTFFsdlE?oc=5",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-25T01:19:54.000Z",
-   "source": "Reuters",
-   "feedId": "gnews-reuters-markets",
-   "topic": "investments",
-   "hasBody": false,
-   "top": false
-  },
-  {
    "id": "6147a95019221a05",
    "title": "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system",
    "link": "https://www.channelnewsasia.com/business/astronauts-conduct-6-hour-spacewalk-in-bid-repair-critical-space-station-cooling-system-6736661",
@@ -3853,71 +4124,6 @@
    "top": false
   },
   {
-   "id": "f98b22dd223a62e9",
-   "title": "Authors",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAxand4X1VQaXNvUm9ZWl9NTDlPcUFLY2d3N0h5WGExR2QwNW8xTVVrM3B3eXVlbk9NWDh2akNXanJjNl8yNlgwdGdOMEw1Rm00U3dBb3Ezbi1MY0txM2JON2hEYw?oc=5",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-25T01:00:00.000Z",
-   "source": "The Star",
-   "feedId": "gnews-star",
-   "topic": "malaysia",
-   "hasBody": false,
-   "top": false
-  },
-  {
-   "id": "96ac84e3146dabd8",
-   "title": "Gulf Marine Services PLC (GLMSF.PK) | Stock Price & Latest News",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TSU5vNU50aFlJSERZdWFJNTVHZ1ZHdW9EcGs1UnJoSV9NSHJHUWhoM1JoZVBCa2I5LWZHNjlWUVZUQ3JJaldKTGlYU3RrUUE3czl4LUtmcEZmdm1YVnJmSlhjQkxTeXdaTEpNQlBVQk4?oc=5",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-25T00:48:57.000Z",
-   "source": "Reuters",
-   "feedId": "gnews-reuters-markets",
-   "topic": "investments",
-   "hasBody": false,
-   "top": false
-  },
-  {
-   "id": "3fc871585c9aab09",
-   "title": "CLP321331116.TXEA%5EG24 - | Stock Price & Latest News",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUHZtRG5ndUZ0WFdjMk1QVHRMYjJvanJMS2lSSjdVcHBscmJKaF9ZUF9xeVdhSWdmZDhUOWdEa3pIanIxZmsxaUdJbDYzYXNTZGwyUEVNY0VzeGVZMTRfS3lHektyeU1NemtRVFNBNUJ5X0p4WEdxZVBJWXA1dzlSd21QVWdGaE9NQWFubHZfWE1zZw?oc=5",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-25T00:47:39.000Z",
-   "source": "Reuters",
-   "feedId": "gnews-reuters-markets",
-   "topic": "investments",
-   "hasBody": false,
-   "top": false
-  },
-  {
-   "id": "325944ad309d3351",
-   "title": "Wall Street higher, dollar dips as Trump to sign chip crackdown",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZUWpOT0JpQ1ZHQ1RuTzcyMlhzdmJ5U3lLSFBKOVFlU3hMUVJYNE9QNnkxNjd5b2FLLUprYU13aXF1c2U1MENfSWJJaEJoZjRF?oc=5",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-25T00:47:21.000Z",
-   "source": "The Edge Malaysia",
-   "feedId": "gnews-edge",
-   "topic": "business",
-   "hasBody": false,
-   "top": false
-  },
-  {
-   "id": "4f91133e87e6794c",
-   "title": "Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSEJJOVlfaHZPS0tDRkdlWGp1a3NITDVWRGtrUFVJUEhhNVRNUHlpclNvalF4WkdySzdrWDVScjg2M3V1RlVYSlAxSUNkeFZZSFJfOGpLanY5NTltd2FaRlJkOS1Mc29xTjc3WS02VlVPTmx3VVJkWDZqVW9hMnV2eVdCTlhLUVk0REpNSW03NUpTbHZRc2lSd2NxdGlRc01wSGh1dU5nUUlfNDFLNUlvWmF0SjJYRWhQZ3c?oc=5",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-25T00:42:55.000Z",
-   "source": "Reuters",
-   "feedId": "gnews-reuters-markets",
-   "topic": "investments",
-   "hasBody": false,
-   "top": false
-  },
-  {
    "id": "8935a44ad957ff47",
    "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
    "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
@@ -3925,22 +4131,9 @@
    "image": "https://i.guim.co.uk/img/media/d3a7866cee00d701a5d12b00ded213298af4ce35/1492_1554_4937_3950/master/4937.jpg?width=700&quality=85&auto=format&fit=max&s=e75a580d27f52fef17508a7085399860",
    "published": "2026-12-25T00:33:24.000Z",
    "source": "The Guardian",
-   "feedId": "guardian-world",
-   "topic": "world",
+   "feedId": "guardian-business",
+   "topic": "business",
    "hasBody": true,
-   "top": false
-  },
-  {
-   "id": "66ef6ac33922e07f",
-   "title": "When it feels like the end",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNa3RDaEx4UzNOSnliUms4VzVJeXMzUFpwUlpzVFM2XzFrZVFLNFhHVWpCNHYyc3ZjOWtzeVd0bXd3Z21hb3Rhckx4LVlUZGx5by1xNHpIUm9tT1hMOVdQWU5ydUpmaGpiWk91dmtnMGg1ajNpT3lKRHptR2pYSG50Ng?oc=5",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-25T00:26:39.000Z",
-   "source": "The Star",
-   "feedId": "gnews-star",
-   "topic": "malaysia",
-   "hasBody": false,
    "top": false
   },
   {
@@ -3957,77 +4150,25 @@
    "top": false
   },
   {
-   "id": "b4bc536258d15de0",
-   "title": "Midnight sun, midnight run",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wSlVCZi1UbjlISi1OOVJwaTRGM1dTVV9RNDBkS2dQQ193anRJVGdfajF6b2xqVDMwTFpzTWpRZ1lJV2ZIQk9UT0gxWnN0R3ZuaFZWY1B1aVE5RGlkaGVpQUV4THJpY2Zwenl2aXJDUU9nZTd5MU9LcXFSY1B0Tnc?oc=5",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-25T00:20:41.000Z",
-   "source": "The Star",
-   "feedId": "gnews-star",
-   "topic": "malaysia",
-   "hasBody": false,
-   "top": false
-  },
-  {
-   "id": "933b802381334f2c",
-   "title": "TCW Transform Systems ETF (PWRD.OQ) | Stock Price & Latest News",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByQ3d0YUlaV3Z1SEpRRkpHR3RfaEhnT0hLYi1seUVqVFd3VC0wc1gtTjlBcWtTYkFuVFV0anVibDk1U0tFNVJjekF2Q05UU3NpeEN5c05HNDZyUQ?oc=5",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-25T00:10:46.000Z",
-   "source": "Reuters",
-   "feedId": "gnews-reuters-markets",
-   "topic": "investments",
-   "hasBody": false,
-   "top": false
-  },
-  {
-   "id": "73e83921c780bb9e",
-   "title": "United Malacca Bhd (UMRS.KL) | Stock Price & Latest News",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oQm9hYXNwWk93Q2lCX1MtZV95N1pud2REUVVFQlJQUDFSVmgyWS1zMUhIZFVJYUc3N3o4V3pQWkgwdlVFM1ZmZ1J3NHZyV0VnZzFGSThUTmFBY0FPcm9ZVEI1cFlkZ1IzSXM3Yw?oc=5",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-25T00:10:01.000Z",
-   "source": "Reuters",
-   "feedId": "gnews-reuters-markets",
-   "topic": "investments",
-   "hasBody": false,
-   "top": false
-  },
-  {
-   "id": "565f1759f8f76776",
-   "title": "Let not anger override our reason",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU0xOc1FZRExNVEpGOXJ5ZnhqVEhwQmtPMDBpMjRnaTgtT3BFS2FQeGVpNlpiUFZoLTdvbmxBTUgxTFpET1Jsb0dxVXRUVGRCd0NpdWtFa1cwZVB4OTRiZktHc2c4UDlSWWJBSUtkRzRQRUIxODE2NDZWNzBSSWxMcnU1cGpBVnpBZEtXeHprUzA?oc=5",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-25T00:09:53.000Z",
-   "source": "The Star",
-   "feedId": "gnews-star",
-   "topic": "malaysia",
-   "hasBody": false,
-   "top": false
-  },
-  {
-   "id": "fd0f9b34f79b5cfa",
-   "title": "Public hospital parking rates: Put fairness, compassion first",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQkJRYUFBX2tTOUJYNzJHLVRSTXE2RXc0VWNxc0NGNzFfUlVwV0dIZERWTW9mQ0E0di1mSDVnbnhhYmJEQzdNMUMwX294QVZPM251RVhQanZIcjJqM21rU0JXVmRORXNTcG43S2ZSc0owQzBSTUhwcTJOWnM5LVhmbUNaV2Z6aXpXNDVxdjQza24xbmhEZ24yelJFRXlsVDJreXU4RVQ3RE10YkQ5RGZkY0pyYw?oc=5",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-25T00:09:53.000Z",
-   "source": "The Star",
-   "feedId": "gnews-star",
-   "topic": "malaysia",
-   "hasBody": false,
-   "top": false
-  },
-  {
    "id": "bf5d6430c93836f0",
    "title": "The Nairobi roundabout home to 50 churches",
    "link": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
    "summary": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4781/live/1e7b2140-ffb7-11f1-83aa-1be806eb3ef7.jpg",
    "published": "2026-12-25T00:09:13.000Z",
+   "source": "BBC News",
+   "feedId": "bbc-world",
+   "topic": "world",
+   "hasBody": false,
+   "top": false
+  },
+  {
+   "id": "239ad9dac7ef2ef1",
+   "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+   "link": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
+   "summary": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/136c/live/85d267d0-fe00-11f1-b462-6bbda1ac84cb.jpg",
+   "published": "2026-12-25T00:02:53.000Z",
    "source": "BBC News",
    "feedId": "bbc-world",
    "topic": "world",
@@ -4058,19 +4199,6 @@
    "feedId": "globalvoices",
    "topic": "world",
    "hasBody": true,
-   "top": false
-  },
-  {
-   "id": "a168ce6ebfe8e64d",
-   "title": "Genting Malaysia Bhd (GMALY.PK) | Stock Price & Latest News",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JMENweURhYVJ5UmdmQnVLSDYzdExPUDUyZFVPZ0szV2RjNzI4Ym13c2dzclREN3h4NG5JakVIU0xmM0JQeUxqcXMyVkZRMEg2Z1dSY1E3dzQ2QlBKR3Y4cUlSUjRnMmF0TE1rdkNn?oc=5",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-24T23:58:41.000Z",
-   "source": "Reuters",
-   "feedId": "gnews-reuters-markets",
-   "topic": "investments",
-   "hasBody": false,
    "top": false
   },
   {
@@ -4113,19 +4241,6 @@
    "top": false
   },
   {
-   "id": "f687f0c4adafe31d",
-   "title": "Jo Ghani: I will obey King and stay on",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSG5taTY1SFNsbDU2Rjc5UWFwamQxSjR0TUttUjFYRlpXMnlUTjFyR2llTU1KcGlZNzA3QWlfc2RYdEoyNGo3UjBxRjM2YXRDTklucEdPVmdDUG8wVWJvUUlTWjlIc3ZwYlAwSExkNGwzd3JlVFZmMzBxMXVVV2cxY2JOeE9uMlZlZUJrdG44d0I?oc=5",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-24T23:39:43.000Z",
-   "source": "The Star",
-   "feedId": "gnews-star",
-   "topic": "malaysia",
-   "hasBody": false,
-   "top": false
-  },
-  {
    "id": "8cdee7e1737c1eda",
    "title": "Devils are bottom, but City are doomed",
    "link": "https://www.freemalaysiatoday.com/category/opinion/2026/12/25/devils-are-bottom-but-city-are-doomed",
@@ -4135,19 +4250,6 @@
    "source": "Free Malaysia Today",
    "feedId": "fmt-opinion",
    "topic": "opinion",
-   "hasBody": true,
-   "top": false
-  },
-  {
-   "id": "0794812e57006e2f",
-   "title": "Jake Paul’s boxing career at a crossroads after brutal knockout by Cédric Doumbé",
-   "link": "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement",
-   "summary": "YouTuber-turned-boxer knocked out cold in sixth Anthony Joshua, Yamine Lamal watch from ringside Britain’s Cameron beats Mayer again to retain title In pictures: Jake Paul’s Christmas knockout nightmare Jake Paul’s second career as a prizefighter was left at…",
-   "image": "https://i.guim.co.uk/img/media/caad6b4dced876417fc8f0d3f4fde9f7d333721d/333_0_4274_3417/master/4274.jpg?width=700&quality=85&auto=format&fit=max&s=707f7049bdde36bce8af18fc9f67e763",
-   "published": "2026-12-24T23:25:20.000Z",
-   "source": "The Guardian",
-   "feedId": "guardian-sport",
-   "topic": "sport",
    "hasBody": true,
    "top": false
   },
@@ -4188,19 +4290,6 @@
    "feedId": "simonw",
    "topic": "tech",
    "hasBody": false,
-   "top": false
-  },
-  {
-   "id": "98830992cdc96be2",
-   "title": "Hegseth reportedly approves Pentagon support for ICE deportation flights",
-   "link": "https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights",
-   "summary": "Internal memo said military brass had approved 800 flight mission hours for support for next year Pete Hegseth, the US defense secretary, has approved Pentagon support of US Immigration and Customs Enforcement (ICE) deportation flights from the US next year,…",
-   "image": "https://i.guim.co.uk/img/media/3b65f122c5e856a40b84727f1cae8d4063c5dac6/520_0_3659_2929/master/3659.jpg?width=700&quality=85&auto=format&fit=max&s=0d6b12fb446856c2a51fd9861b41dbfc",
-   "published": "2026-12-24T22:56:45.000Z",
-   "source": "The Guardian",
-   "feedId": "guardian-world",
-   "topic": "world",
-   "hasBody": true,
    "top": false
   },
   {
@@ -4308,19 +4397,6 @@
    "top": false
   },
   {
-   "id": "c469ef9defcad51a",
-   "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-   "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-   "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg",
-   "published": "2026-12-24T20:56:02.000Z",
-   "source": "BBC News",
-   "feedId": "bbc-world",
-   "topic": "world",
-   "hasBody": false,
-   "top": false
-  },
-  {
    "id": "f71436b10bdb9a15",
    "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
    "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
@@ -4331,32 +4407,6 @@
    "feedId": "bbc-world",
    "topic": "world",
    "hasBody": false,
-   "top": false
-  },
-  {
-   "id": "bcd8c674b06fb819",
-   "title": "Jack Draper to miss Australian Open as he continues recovery from arm injury",
-   "link": "https://www.theguardian.com/sport/2026/dec/24/tennis-jack-draper-misses-australian-open-arm-injury",
-   "summary": "Briton has not played since August due to bone bruising Draper plans to ‘build up gradually’ rather than play slam Jack Draper will miss the upcoming Australian Open as he works his way ⁠back from longstanding injury issues, the Briton announced via social…",
-   "image": "https://i.guim.co.uk/img/media/e136d6846e4fa24230cd52bf5f91cce2daa41f59/255_0_2548_2038/master/2548.jpg?width=700&quality=85&auto=format&fit=max&s=da752d554678f346e9c600e47a030cec",
-   "published": "2026-12-24T20:45:53.000Z",
-   "source": "The Guardian",
-   "feedId": "guardian-sport",
-   "topic": "sport",
-   "hasBody": true,
-   "top": false
-  },
-  {
-   "id": "681381f36d23c7f8",
-   "title": "Premier League: 10 things to look out for this weekend",
-   "link": "https://www.theguardian.com/football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend",
-   "summary": "History favours Hull at home to Liverpool, and Manchester United hope to launch their relegation escape plan Aston Villa meeting Leeds in a battle to occupy the Champions League qualification places has echoes of the late 1990s. It has been far too long since…",
-   "image": "https://i.guim.co.uk/img/media/8064d72b8906ec78c5c306a8ea0e8443f01788c4/0_0_4868_3895/master/4868.jpg?width=700&quality=85&auto=format&fit=max&s=b857f5fbb5d7958a6612cdde8f61ad5e",
-   "published": "2026-12-24T20:00:32.000Z",
-   "source": "The Guardian",
-   "feedId": "guardian-sport",
-   "topic": "sport",
-   "hasBody": true,
    "top": false
   },
   {
@@ -4435,19 +4485,6 @@
    "feedId": "bbc-world",
    "topic": "world",
    "hasBody": false,
-   "top": false
-  },
-  {
-   "id": "47282cc7b7d14734",
-   "title": "Cowboys’ CeeDee Lamb vents about NFL fines: ‘If you don’t want me here just say dat’",
-   "link": "https://www.theguardian.com/sport/2026/dec/24/ceedee-lamb-dallas-cowboys-nfl-fines-200000",
-   "summary": "Lamb says he’s paid ‘well over’ $200,000 in fines Receiver says he has been fined for every game Five-time Pro Bowler tied for NFL lead in receptions Dallas Cowboys wide receiver CeeDee Lamb feels as though he has been in the giving spirit far too often – and…",
-   "image": "https://i.guim.co.uk/img/media/d013af0ff91ff45d42042fd77977db403ed5df4e/630_0_4284_3429/master/4284.jpg?width=700&quality=85&auto=format&fit=max&s=9821f2d3035627048f52e4886d817ea4",
-   "published": "2026-12-24T19:05:42.000Z",
-   "source": "The Guardian",
-   "feedId": "guardian-sport",
-   "topic": "sport",
-   "hasBody": true,
    "top": false
   },
   {
@@ -4965,8 +5002,8 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
    "published": "2026-12-24T14:25:11.000Z",
    "source": "BBC News",
-   "feedId": "bbc-world",
-   "topic": "world",
+   "feedId": "bbc-business",
+   "topic": "business",
    "hasBody": false,
    "top": false
   },
@@ -4997,9 +5034,9 @@
    "top": false
   },
   {
-   "id": "059b1250a3e586b5",
+   "id": "1abdf98c2bff570c",
    "title": "Time's up for 7-Eleven in Cambodia - NST Online",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSzJjbGpEVE0tRURsUU12aXFULXNlMy1wc2JKUTE5MTJYT1pNa0pxU0RscE9ad193OTJVVUo5RVVJT29IQzFNaFVnQ0lTTjc1UmZ6NG9rTUhYbFh2ai1EbXN4RDhYZVYwV2ZZWlhET2U1a0haX1ZBUThTSVAzMnFzYXRpSktKTzls0gGOAUFVX3lxTE9GYXU0WnBfVUM3T0xTdnFFNVY2QkhWTWU0SER0UVlVRWhTbmxoZnlTSDh0ZS1TdFJ0ZFJfUkhoc0VjMnduMl94VWFmdURVZXRjMzZWR1BqXzQ2TGVldHd5SUhqeEpfMTBJcDBZQ2RZU213S2dxNVd4VEt1UWZlRjVYdzJCR1l5Yl9XaGRXeFE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVm4zZUliano5d0RlbHhJZDlZMTM4Qmhac1NUdk9fbTRYbm9QMWhWWDlrV2UxSnczalVwbS1Qa3gzeEgxbWlwNFh4ZURmc2V5Q1hzYW9aQkp6cUw0VVJHLUV3ZHlIb00teHhzZUpIM1lDcFJ6eFBYNjBjem5hcGtQRFhRdFdjenptMmpUU05SWHZLb0cwTFhJdmVud9IBjgFBVV95cUxPRmF1NFpwX1VDN09MU3ZxRTVWNkJIVk1lNEhEdFFZVUVoU25saGZ5U0g4dGUtU3RSdGRSX1JIaHNFYzJ3bjJfeFVhZnVEVWV0YzM2VkdQal80NkxlZXR3eUlIanhKXzEwSXAwWUNkWVNtd0tncTVXeFRLdVFmZUY1WHcyQkdZeWJfV2hkV3hR?oc=5",
    "summary": "",
    "image": "",
    "published": "2026-12-24T14:02:05.000Z",
@@ -5348,32 +5385,6 @@
    "top": false
   },
   {
-   "id": "e2835aa75bba95ac",
-   "title": "RAM raises MTT Shipping outlook to 'Positive' after RM652mil IPO recap - NST Online",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbHNxNjk0V1R6RlE5V3RMYUl4Sl8yUFZwTW1hcElvalBzeWdlbzgyUjZ2SllVUEMwS0NsTTZaLWNjVHY0ejVaa2U2blpXd3VodHRGaTFIeGNXR1Y1ZC11VmtjUG5vN3RIQTlKdmF2dEJTM1BWSGROT0Z6ZWNoTDhCUnBPMjZZVElYTGVtV3hPckt1cUxUWXF0TG5GUUFhTzNQdHpRaWE2ZDMzYkdsUDdudEVvU21uU3lX0gG-AUFVX3lxTFBDUWI3M0p5V0RSdlktZzFzblNDUUctaXJRZko3ZzVCcUh2VXo2YXNVZTAwWk5ZNUJXWFhxZm5RaE5KdnZYM3hySkpNR0pOemJxMm5QRndjTnJUTDVJRTRqekZCZHNUVmd1WEwyV25MSVhaUzZMNktRREJUOE1UNF9xb2o3WHNoNVNRVjNuVmd4aDFNZ19vXzFlN1FEUTZUTEpRXzI0MGR6T01BNTlVaGJWVFVEbWVMTzQ0anQ1WkE?oc=5",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-24T12:37:35.000Z",
-   "source": "New Straits Times",
-   "feedId": "gnews-nst-business",
-   "topic": "finance",
-   "hasBody": false,
-   "top": false
-  },
-  {
-   "id": "6b4f08b899f6f413",
-   "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-   "link": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-   "summary": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/84de/live/9291de50-ff91-11f1-857b-116d6e26972c.png",
-   "published": "2026-12-24T12:35:23.000Z",
-   "source": "BBC News",
-   "feedId": "bbc-world",
-   "topic": "world",
-   "hasBody": false,
-   "top": false
-  },
-  {
    "id": "72b1df6fc9d16de0",
    "title": "Meta ordered to stop selling smart glasses in the Netherlands",
    "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
@@ -5621,19 +5632,6 @@
    "top": false
   },
   {
-   "id": "842da7b3c7e33ba9",
-   "title": "NIKKEI-H27 (065427), NIKKEI-H27: PW NIKKEI STOCK AVERAGE (NIKKEI 225) (MACQ) - Market Watch",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IUTJCcGRIcGowS3ZRbG5VN0N2dFppMFFtQUNnRjcxSkpVZ18wOFcxV2RfcTdaSG5pNEVIWHJYbTNUaWNWNjBDRXBDNHhSdG9nQWVhc1dPbFVqQ054blhHeUlpNG5pZVNkXzd2X2tqclVYRXRvREdRa1dSNnlHdnM?oc=5",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-24T11:14:00.000Z",
-   "source": "The Star",
-   "feedId": "gnews-star-marketwatch",
-   "topic": "investments",
-   "hasBody": false,
-   "top": false
-  },
-  {
    "id": "1e07371fb36ca445",
    "title": "CAREPLS-R1 (0163R1), CAREPLUS GROUP BERHAD - ORDINARY RIGHTS - Market Watch",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92eUFWSmFFZ0JJQTdqTmptTHNlQ3d2cTBJOFMyM2tqeFREeGkyRWZZS082WjdXb2FCalFKS3E1MzBKVlpUZFVnRW1YOTFiYU1OVmJaanNnbFpIRGhuUEhCdW4yQnpIeFFKWWU4RTc2TGRiVENwY2ZlbV9Ic0pPMW8?oc=5",
@@ -5647,9 +5645,9 @@
    "top": false
   },
   {
-   "id": "d233c1c0bd6b795b",
-   "title": "MALAKOFC83 (526483), MALAKOFC83: CW MALAKOFF CORPORATION BERHAD (KIBB) - Market Watch",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BaTFwT1FvQ3QxLWVneTl1cDZPY2VNM1VaX3JXSUVZY2NTU0hONG52RE1GTUlnTTJVZ3JBQzJBak9pY25SRW1fUUhIbzBGRmpDN19UdTlRdmFwTHVaMnhfN3FLTEtZZmNMa2VCcXphNm5iZ1F0dDh2WG0tdXVlQU0?oc=5",
+   "id": "842da7b3c7e33ba9",
+   "title": "NIKKEI-H27 (065427), NIKKEI-H27: PW NIKKEI STOCK AVERAGE (NIKKEI 225) (MACQ) - Market Watch",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IUTJCcGRIcGowS3ZRbG5VN0N2dFppMFFtQUNnRjcxSkpVZ18wOFcxV2RfcTdaSG5pNEVIWHJYbTNUaWNWNjBDRXBDNHhSdG9nQWVhc1dPbFVqQ054blhHeUlpNG5pZVNkXzd2X2tqclVYRXRvREdRa1dSNnlHdnM?oc=5",
    "summary": "",
    "image": "",
    "published": "2026-12-24T11:14:00.000Z",
@@ -5728,6 +5726,19 @@
    "id": "89bf860313493fcd",
    "title": "PBBANK-C2V (12952V), PBBANK-C2V: CW PUBLIC BANK BERHAD (MACQ) - Market Watch",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fYlI3WGVzZXN2NVhvbHVJbmRsRTFsUVE0Ry1hSlRaU0VqbEF4M0dGYnNOLVdRd0RmcVBCSGUtYVFDTlk5clI4LXNweWVJY0piak91S1V5SmdhdUhTeTJWU2RBSFNDMGlSV3B5dTg3WWJEZjZRbnY0aUlIQzFaUWs?oc=5",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-24T11:14:00.000Z",
+   "source": "The Star",
+   "feedId": "gnews-star-marketwatch",
+   "topic": "investments",
+   "hasBody": false,
+   "top": false
+  },
+  {
+   "id": "c349670a60f457de",
+   "title": "PMETAL-C3E: CW PRESS METAL ALUMINIUM HOLDINGS BERHAD (AM)",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4NDRJbDcxbmtNdXNWVmVmVGNkTXYySXB6cEpEWjVUbVpJaVByTG1Zc0FJa3JXa3JwV3hYUTJwazF4bk05X2NFeHhBY20yV1p1bDk0VUQ3VU4wUWFhcE12R2NYbzhjQ0dLLTZmVHVzeENHakt3aERoWlY4ampKblE?oc=5",
    "summary": "",
    "image": "",
    "published": "2026-12-24T11:14:00.000Z",
@@ -6180,19 +6191,6 @@
    "top": false
   },
   {
-   "id": "f52767093574a55a",
-   "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
-   "link": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
-   "summary": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a281/live/d1aacf00-ff43-11f1-8330-bdc32ca227b5.jpg",
-   "published": "2026-12-24T04:06:39.000Z",
-   "source": "BBC News",
-   "feedId": "bbc-world",
-   "topic": "world",
-   "hasBody": false,
-   "top": false
-  },
-  {
    "id": "517a5c5cb54dbc49",
    "title": "5 persoalan untuk BN selepas keluar kerajaan perpaduan",
    "link": "https://www.freemalaysiatoday.com/category/opinion/2026/12/24/5-persoalan-untuk-bn-selepas-keluar-kerajaan-perpaduan",
@@ -6226,8 +6224,8 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a38e/live/7bffbb50-ff80-11f1-83aa-1be806eb3ef7.png",
    "published": "2026-12-24T03:20:17.000Z",
    "source": "BBC News",
-   "feedId": "bbc-world",
-   "topic": "world",
+   "feedId": "bbc-business",
+   "topic": "business",
    "hasBody": false,
    "top": false
   },
@@ -6349,6 +6347,19 @@
    "top": false
   },
   {
+   "id": "f791d28344b236f8",
+   "title": "The doctor taking on India's healthcare giants to save children",
+   "link": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
+   "summary": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab14/live/af3d96c0-ff7d-11f1-83aa-1be806eb3ef7.jpg",
+   "published": "2026-12-23T22:54:43.000Z",
+   "source": "BBC News",
+   "feedId": "bbc-world",
+   "topic": "world",
+   "hasBody": false,
+   "top": false
+  },
+  {
    "id": "36d74c8b608a9c40",
    "title": "The AI winter is already here",
    "link": "https://www.freemalaysiatoday.com/category/opinion/2026/12/24/the-ai-winter-is-already-here",
@@ -6424,6 +6435,19 @@
    "feedId": "globalvoices",
    "topic": "world",
    "hasBody": true,
+   "top": false
+  },
+  {
+   "id": "c36c5cb1f34f3a91",
+   "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
+   "link": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
+   "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4598/live/0e6a4550-feb4-11f1-9254-ef00a0bb8b1e.jpg",
+   "published": "2026-12-23T19:55:03.000Z",
+   "source": "BBC News",
+   "feedId": "bbc-world",
+   "topic": "world",
+   "hasBody": false,
    "top": false
   },
   {
@@ -7945,19 +7969,6 @@
    "feedId": "fmt-opinion",
    "topic": "opinion",
    "hasBody": true,
-   "top": false
-  },
-  {
-   "id": "c0ef85594a0c2a65",
-   "title": "'They could end up being your boss': The risks and rewards of workplace romances",
-   "link": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
-   "summary": "Many relationships start at work, despite there being a host of emotional and professional risks.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dab8/live/4da30470-fd31-11f1-b462-6bbda1ac84cb.png",
-   "published": "2026-12-22T00:01:13.000Z",
-   "source": "BBC News",
-   "feedId": "bbc-business",
-   "topic": "business",
-   "hasBody": false,
    "top": false
   },
   {
